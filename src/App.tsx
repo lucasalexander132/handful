@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react';
 import { useTheme } from "next-themes";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { AppShell } from "@/components/layout";
+import { OnboardingCarousel } from "@/components/onboarding";
 import { db } from './db/schema';
 import { addFoodLog } from './db/operations';
 import { downloadBackup } from './db/backup';
-import { usePersistentStorage, useTodayFoodLogs, useOnboardingComplete, useTodayHandfulTotal } from './hooks';
+import { useTodayFoodLogs, useOnboardingComplete, useTodayHandfulTotal } from './hooks';
 import { setItem, getItem } from './lib/storage';
 
 function App() {
@@ -13,7 +15,6 @@ function App() {
   const [mounted, setMounted] = useState(false);
   const logs = useTodayFoodLogs(); // Live query - auto-updates when data changes
   const totalHandfuls = useTodayHandfulTotal();
-  const isPersisted = usePersistentStorage();
   const { isComplete, isLoading, completeOnboarding, resetOnboarding } = useOnboardingComplete();
   const { theme, setTheme } = useTheme();
 
@@ -42,59 +43,80 @@ function App() {
     alert(`Storage test: ${value} (check localStorage in DevTools)`);
   }
 
-  if (!mounted) return null;
+  // Show nothing until client-side theme is resolved
+  if (!mounted || isLoading) {
+    return (
+      <AppShell>
+        <div className="flex-1 flex items-center justify-center">
+          <div className="animate-pulse text-muted-foreground">Loading...</div>
+        </div>
+      </AppShell>
+    );
+  }
 
+  // Show onboarding for first-time users
+  if (!isComplete) {
+    return (
+      <AppShell>
+        <OnboardingCarousel onComplete={completeOnboarding} />
+      </AppShell>
+    );
+  }
+
+  // Main app content (placeholder for now)
   return (
-    <div className="min-h-screen bg-background text-foreground p-6">
-      <h1 className="text-2xl font-bold text-primary mb-4">Handful</h1>
+    <AppShell>
+      <div className="flex-1 p-6">
+        <h1 className="text-2xl font-bold text-primary mb-4">Handful</h1>
 
-      <Card className="mb-4">
-        <CardHeader>
-          <CardTitle>Design System Test</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <div className="text-sm text-muted-foreground space-y-1 mb-4">
-            <p>Theme: {theme}</p>
-            <p>Storage persisted: {isPersisted === null ? 'checking...' : isPersisted ? '✓ Yes' : '✗ No'}</p>
-            <p>Onboarding: {isLoading ? 'loading...' : isComplete ? '✓ Complete' : '✗ Not complete'}</p>
-            <p>Today's handful total: {totalHandfuls ?? 'loading...'}</p>
-          </div>
-          <div className="flex gap-2 flex-wrap">
-            <Button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
-              Toggle Theme
-            </Button>
-            <Button variant="secondary" onClick={handleAddLog} disabled={!dbReady}>
-              Add Log
-            </Button>
-            <Button variant="outline" onClick={handleDownloadBackup} disabled={!dbReady}>
-              Download Backup
-            </Button>
-          </div>
-        </CardContent>
-      </Card>
-
-      {dbReady ? (
-        <Card>
+        <Card className="mb-4">
           <CardHeader>
-            <CardTitle>Today's Logs: {logs?.length ?? 0}</CardTitle>
+            <CardTitle>Welcome Back!</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="space-y-2">
-              {logs && logs.map(log => (
-                <div key={log.id} className="text-sm text-muted-foreground">
-                  {log.category}: {log.handfuls} handful(s) at {new Date(log.timestamp).toLocaleTimeString()}
-                </div>
-              ))}
-              {(!logs || logs.length === 0) && (
-                <p className="text-sm text-muted-foreground">No logs yet today</p>
-              )}
+            <p className="text-muted-foreground mb-4">
+              You've completed onboarding. This will be the main screen.
+            </p>
+            <div className="flex gap-2 flex-wrap">
+              <Button
+                onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                variant="outline"
+              >
+                Toggle Theme ({theme})
+              </Button>
+              <Button
+                onClick={resetOnboarding}
+                variant="secondary"
+              >
+                Reset Onboarding
+              </Button>
             </div>
           </CardContent>
         </Card>
-      ) : (
-        <p className="text-muted-foreground">Loading database...</p>
-      )}
-    </div>
+
+        {dbReady ? (
+          <Card>
+            <CardHeader>
+              <CardTitle>Today's Logs: {logs?.length ?? 0}</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-2">
+                {logs && logs.map(log => (
+                  <div key={log.id} className="text-sm text-muted-foreground">
+                    {log.category}: {log.handfuls} handful(s) at {new Date(log.timestamp).toLocaleTimeString()}
+                  </div>
+                ))}
+                {(!logs || logs.length === 0) && (
+                  <p className="text-sm text-muted-foreground">No logs yet today</p>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        ) : (
+          <p className="text-muted-foreground">Loading database...</p>
+        )}
+      </div>
+    </AppShell>
   );
 }
 
