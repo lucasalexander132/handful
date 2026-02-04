@@ -1,0 +1,115 @@
+# Requirements: Handful Food Tracker
+
+**Defined:** 2026-02-04
+**Core Value:** Simple, sustainable food awareness using handfuls instead of calories
+
+## v1 Requirements
+
+Requirements for initial release. Each maps to roadmap phases.
+
+### Handful Tracking
+
+- [ ] **HAND-01**: User can log handfuls with three types: Fruits & Veggies (0 points), Carbs & Protein (1 point), Treats & Cheats (2 points)
+- [ ] **HAND-02**: User can tap quick-add buttons for each handful type on main screen
+- [ ] **HAND-03**: User can see today's running handful total prominently displayed
+- [ ] **HAND-04**: User can see visual indicator of current zone (under 6 = losing, 6-8 = maintaining, over 10 = gaining)
+- [ ] **HAND-05**: User can navigate to view and edit past days
+
+### Hunger Tracking
+
+- [ ] **HUNG-01**: User can log hunger level on 1-10 scale (1 = starving, 10 = stuffed)
+- [ ] **HUNG-02**: User can see recent hunger readings on main screen
+
+### Weight Tracking
+
+- [ ] **WGHT-01**: User can log daily weight
+- [ ] **WGHT-02**: User can see weight history as simple line graph with trend smoothing
+
+### Progress & Motivation
+
+- [ ] **PROG-01**: User can see daily logging streak count (any log counts: food, hunger, or weight)
+- [ ] **PROG-02**: User's streak persists across days when they log anything
+
+### Weekly Reflections
+
+- [ ] **WEEK-01**: User can see weekly summary stats (avg handfuls, weight change)
+- [ ] **WEEK-02**: User can respond to weekly prompts: what went well / what you struggled with
+
+### Notifications
+
+- [ ] **NOTF-01**: User can set up push notification reminders at configurable times
+- [ ] **NOTF-02**: User receives reminder notifications to log handfuls
+
+### Data & Privacy
+
+- [ ] **DATA-01**: User's data is stored locally in IndexedDB (no account required)
+- [ ] **DATA-02**: User can export their data for backup (JSON/CSV)
+
+### Onboarding & UX
+
+- [ ] **UX-01**: User sees simple onboarding explaining handful concept on first launch
+- [ ] **UX-02**: App is mobile-first with responsive design
+- [ ] **UX-03**: User sees daily summary view (today's handfuls, recent hunger, streak)
+
+## v2 Requirements
+
+Deferred to future release. Tracked but not in current roadmap.
+
+### Enhancements
+
+- **ENH-01**: User can attach photos to log entries (visual food diary)
+- **ENH-02**: User can add notes to individual entries
+- **ENH-03**: User can use dark mode
+- **ENH-04**: User can customize reminder frequency and messages
+- **ENH-05**: User can install app to home screen (full PWA with offline support)
+
+## Out of Scope
+
+Explicitly excluded. Documented to prevent scope creep.
+
+| Feature | Reason |
+|---------|--------|
+| Calorie counting | Contradicts core value — handfuls replace this |
+| Macro tracking | Adds complexity, targets different user (bodybuilders) |
+| Food database / barcode scanning | Over-engineering; handfuls are simpler than searching |
+| Social features / sharing | Privacy-first; creates comparison anxiety |
+| Cloud sync / accounts | Keeping it simple, local-first |
+| AI meal recognition | Accuracy issues, requires cloud, over-engineered |
+| Explicit goal modes | Thresholds are informational only — no pressure |
+| Meal planning / recipes | Out of scope — tracking only |
+
+## Traceability
+
+Which phases cover which requirements. Updated during roadmap creation.
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| HAND-01 | TBD | Pending |
+| HAND-02 | TBD | Pending |
+| HAND-03 | TBD | Pending |
+| HAND-04 | TBD | Pending |
+| HAND-05 | TBD | Pending |
+| HUNG-01 | TBD | Pending |
+| HUNG-02 | TBD | Pending |
+| WGHT-01 | TBD | Pending |
+| WGHT-02 | TBD | Pending |
+| PROG-01 | TBD | Pending |
+| PROG-02 | TBD | Pending |
+| WEEK-01 | TBD | Pending |
+| WEEK-02 | TBD | Pending |
+| NOTF-01 | TBD | Pending |
+| NOTF-02 | TBD | Pending |
+| DATA-01 | TBD | Pending |
+| DATA-02 | TBD | Pending |
+| UX-01 | TBD | Pending |
+| UX-02 | TBD | Pending |
+| UX-03 | TBD | Pending |
+
+**Coverage:**
+- v1 requirements: 20 total
+- Mapped to phases: 0
+- Unmapped: 20 (awaiting roadmap)
+
+---
+*Requirements defined: 2026-02-04*
+*Last updated: 2026-02-04 after initial definition*

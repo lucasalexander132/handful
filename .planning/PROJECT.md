@@ -6,7 +6,7 @@ A mobile-first web app for mindful eating that tracks food intake by "handfuls" 
 
 ## Core Value
 
-Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (normal=1, junk=2, healthy=0) and the 6/8/10 thresholds must be clear and fast to use.
+Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (Fruits & Veggies=0, Carbs & Protein=1, Treats & Cheats=2) and the 6/8/10 thresholds must be clear and fast to use.
 
 ## Requirements
 
@@ -16,20 +16,22 @@ Simple, sustainable food awareness without the complexity or pressure of calorie
 
 ### Active
 
-- [ ] Log handfuls with three types: normal (1 point), junk (2 points), healthy (0 points)
+- [ ] Log handfuls with three types: Fruits & Veggies (0), Carbs & Protein (1), Treats & Cheats (2)
 - [ ] Quick-add buttons for each handful type on main screen
 - [ ] Display today's running handful total prominently
 - [ ] Show visual indicator of current zone (under 6 = losing, 6-8 = maintaining, over 10 = gaining)
 - [ ] Log hunger level on 1-10 scale (1 = starving, 10 = stuffed)
 - [ ] Display recent hunger readings on main screen
 - [ ] Log daily weight
-- [ ] Display weight history as simple line graph
+- [ ] Display weight history as simple line graph with trend smoothing
 - [ ] Track daily logging streaks (any log counts: food, hunger, or weight)
 - [ ] Weekly reflection module with summary stats (avg handfuls, weight change)
 - [ ] Weekly reflection prompts: what went well / what you struggled with
-- [ ] Export data for backup
-- [ ] All data stored locally (no account required)
+- [ ] Push notification reminders (user-configurable times)
+- [ ] Export data for backup (JSON/CSV)
+- [ ] All data stored locally (IndexedDB, no account required)
 - [ ] Mobile-first responsive design
+- [ ] Simple onboarding explaining handful concept
 
 ### Out of Scope
 
@@ -64,6 +66,7 @@ Weekly reflections focus on process over outcomes. Long-term weight goals feel i
 | Informational thresholds | Reduces pressure, focuses on awareness over goals | — Pending |
 | Local storage only | No backend complexity, privacy-first | — Pending |
 | Streak = any logging | Rewards showing up, not perfection | — Pending |
+| Non-judgmental naming | "Fruits & Veggies / Carbs & Protein / Treats & Cheats" — no moral judgment on food choices | — Pending |
 
 ---
-*Last updated: 2026-02-04 after initialization*
+*Last updated: 2026-02-04 after requirements definition*
