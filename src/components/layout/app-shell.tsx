@@ -1,4 +1,4 @@
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { OfflineIndicator } from './offline-indicator';
 import { usePersistentStorage } from '@/hooks';
 
