@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useTheme } from "next-themes";
+import { Button } from "@/components/ui/button";
+import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { db } from './db/schema';
 import { addFoodLog } from './db/operations';
 import { downloadBackup } from './db/backup';
@@ -43,71 +45,54 @@ function App() {
   if (!mounted) return null;
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen gap-4 p-4 bg-background text-foreground">
-      <h1 className="text-4xl font-bold text-primary">Handful</h1>
+    <div className="min-h-screen bg-background text-foreground p-6">
+      <h1 className="text-2xl font-bold text-primary mb-4">Handful</h1>
 
-      <div className="text-sm text-muted-foreground space-y-1">
-        <p>Theme: {theme}</p>
-        <p>Storage persisted: {isPersisted === null ? 'checking...' : isPersisted ? '✓ Yes' : '✗ No'}</p>
-        <p>Onboarding: {isLoading ? 'loading...' : isComplete ? '✓ Complete' : '✗ Not complete'}</p>
-        <p>Today's handful total: {totalHandfuls ?? 'loading...'}</p>
-      </div>
-
-      <button
-        onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-        className="px-4 py-2 bg-primary text-primary-foreground rounded touch-target"
-      >
-        Toggle Theme
-      </button>
+      <Card className="mb-4">
+        <CardHeader>
+          <CardTitle>Design System Test</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <div className="text-sm text-muted-foreground space-y-1 mb-4">
+            <p>Theme: {theme}</p>
+            <p>Storage persisted: {isPersisted === null ? 'checking...' : isPersisted ? '✓ Yes' : '✗ No'}</p>
+            <p>Onboarding: {isLoading ? 'loading...' : isComplete ? '✓ Complete' : '✗ Not complete'}</p>
+            <p>Today's handful total: {totalHandfuls ?? 'loading...'}</p>
+          </div>
+          <div className="flex gap-2 flex-wrap">
+            <Button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>
+              Toggle Theme
+            </Button>
+            <Button variant="secondary" onClick={handleAddLog} disabled={!dbReady}>
+              Add Log
+            </Button>
+            <Button variant="outline" onClick={handleDownloadBackup} disabled={!dbReady}>
+              Download Backup
+            </Button>
+          </div>
+        </CardContent>
+      </Card>
 
       {dbReady ? (
-        <div className="flex flex-col gap-2">
-          <button
-            onClick={handleAddLog}
-            className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
-          >
-            Test: Add Carbs/Protein Log
-          </button>
-
-          <button
-            onClick={handleDownloadBackup}
-            className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600"
-          >
-            Test: Download Backup
-          </button>
-
-          <button
-            onClick={handleTestStorage}
-            className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600"
-          >
-            Test: Storage (localStorage)
-          </button>
-
-          <button
-            onClick={completeOnboarding}
-            className="px-4 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600"
-          >
-            Test: Complete Onboarding
-          </button>
-
-          <button
-            onClick={resetOnboarding}
-            className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600"
-          >
-            Test: Reset Onboarding
-          </button>
-
-          <div className="mt-4">
-            <h2 className="text-xl font-semibold mb-2">Today's Logs: {logs?.length ?? 0}</h2>
-            {logs && logs.map(log => (
-              <div key={log.id} className="text-sm">
-                {log.category}: {log.handfuls} handful(s) at {new Date(log.timestamp).toLocaleTimeString()}
-              </div>
-            ))}
-          </div>
-        </div>
+        <Card>
+          <CardHeader>
+            <CardTitle>Today's Logs: {logs?.length ?? 0}</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="space-y-2">
+              {logs && logs.map(log => (
+                <div key={log.id} className="text-sm text-muted-foreground">
+                  {log.category}: {log.handfuls} handful(s) at {new Date(log.timestamp).toLocaleTimeString()}
+                </div>
+              ))}
+              {(!logs || logs.length === 0) && (
+                <p className="text-sm text-muted-foreground">No logs yet today</p>
+              )}
+            </div>
+          </CardContent>
+        </Card>
       ) : (
-        <p>Loading database...</p>
+        <p className="text-muted-foreground">Loading database...</p>
       )}
     </div>
   );
