@@ -29,10 +29,15 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. User can log data while offline and it's saved when connection returns
   4. User can tap UI elements easily with one hand (44px+ touch targets)
   5. App installs to home screen and works like native app
-**Plans**: TBD
+**Plans**: 6 plans
 
 Plans:
-- [ ] 01-01: TBD during planning
+- [ ] 01-01-PLAN.md — Project scaffolding with Vite, Capacitor, and PWA config
+- [ ] 01-02-PLAN.md — Earthy design system with shadcn components
+- [ ] 01-03-PLAN.md — Database layer with Dexie and backup/restore
+- [ ] 01-04-PLAN.md — App shell with onboarding carousel
+- [ ] 01-05-PLAN.md — Main screen and settings screen
+- [ ] 01-06-PLAN.md — Human verification checkpoint
 
 ### Phase 2: Core Tracking Loop
 **Goal**: User can log handfuls and hunger levels throughout the day with quick-add interface and see streak progress
@@ -89,7 +94,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Persistence | 0/TBD | Not started | - |
+| 1. Foundation & Data Persistence | 0/6 | Planned | - |
 | 2. Core Tracking Loop | 0/TBD | Not started | - |
 | 3. Weight & Visualization | 0/TBD | Not started | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |
