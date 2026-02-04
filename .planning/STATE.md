@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 1 of 4 (Foundation & Data Persistence)
-Plan: 3 of 6 (01-02 and 01-03 complete)
+Plan: 4 of 6 (01-01, 01-02, 01-03, 01-04 complete)
 Status: In progress
-Last activity: 2026-02-04 — Completed 01-02-PLAN.md (Design System & Theme)
+Last activity: 2026-02-04 — Completed 01-04-PLAN.md (App Shell & Onboarding)
 
-Progress: [███░░░░░░░] 30%
+Progress: [████░░░░░░] 40%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
-- Average duration: 5 min
-- Total execution time: 0.25 hours
+- Total plans completed: 4
+- Average duration: 4 min
+- Total execution time: 0.28 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-foundation-data-persistence | 3 | 15 min | 5 min |
+| 01-foundation-data-persistence | 4 | 17 min | 4.25 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (5 min), 01-02 (7 min), 01-03 (3 min)
-- Trend: Consistent execution speed
+- Last 5 plans: 01-01 (5 min), 01-02 (7 min), 01-03 (3 min), 01-04 (2 min)
+- Trend: Accelerating execution speed
 
 *Updated after each plan completion*
 
@@ -69,6 +69,13 @@ Recent decisions affecting current work:
 - Request persistent storage on app launch via navigator.storage.persist()
 - Use live queries (useLiveQuery) for automatic UI updates when data changes
 
+**From 01-04 (App Shell & Onboarding):**
+- Safe area insets via CSS env() for notched device support (iPhone X+, Android cutouts)
+- Onboarding shows once using Capacitor Preferences persistence
+- Skip link available for users who want immediate access (non-aggressive placement)
+- 3 slides minimum: Welcome, Categories (3 types), Awareness thresholds (6/8/10)
+- AppShell wraps all screens for consistent safe areas and offline detection
+
 ### Pending Todos
 
 None yet.
@@ -83,6 +90,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 16:10:00 (plan execution)
-Stopped at: Completed 01-02-PLAN.md (Design System & Theme)
+Last session: 2026-02-04 16:15:06 (plan execution)
+Stopped at: Completed 01-04-PLAN.md (App Shell & Onboarding)
 Resume file: None
