@@ -97,13 +97,6 @@ export function MainScreen({ onOpenSettings }: MainScreenProps) {
           </div>
         )}
       </main>
-
-      {/* Placeholder for quick-add buttons (Phase 2) */}
-      <footer className="p-4 border-t border-border">
-        <p className="text-center text-sm text-muted-foreground">
-          Quick-add buttons coming in Phase 2
-        </p>
-      </footer>
     </div>
   );
 }
