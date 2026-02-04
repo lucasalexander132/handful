@@ -84,32 +84,32 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HAND-01 | TBD | Pending |
-| HAND-02 | TBD | Pending |
-| HAND-03 | TBD | Pending |
-| HAND-04 | TBD | Pending |
-| HAND-05 | TBD | Pending |
-| HUNG-01 | TBD | Pending |
-| HUNG-02 | TBD | Pending |
-| WGHT-01 | TBD | Pending |
-| WGHT-02 | TBD | Pending |
-| PROG-01 | TBD | Pending |
-| PROG-02 | TBD | Pending |
-| WEEK-01 | TBD | Pending |
-| WEEK-02 | TBD | Pending |
-| NOTF-01 | TBD | Pending |
-| NOTF-02 | TBD | Pending |
-| DATA-01 | TBD | Pending |
-| DATA-02 | TBD | Pending |
-| UX-01 | TBD | Pending |
-| UX-02 | TBD | Pending |
-| UX-03 | TBD | Pending |
+| HAND-01 | Phase 2 | Pending |
+| HAND-02 | Phase 2 | Pending |
+| HAND-03 | Phase 2 | Pending |
+| HAND-04 | Phase 2 | Pending |
+| HAND-05 | Phase 2 | Pending |
+| HUNG-01 | Phase 2 | Pending |
+| HUNG-02 | Phase 2 | Pending |
+| WGHT-01 | Phase 3 | Pending |
+| WGHT-02 | Phase 3 | Pending |
+| PROG-01 | Phase 2 | Pending |
+| PROG-02 | Phase 2 | Pending |
+| WEEK-01 | Phase 4 | Pending |
+| WEEK-02 | Phase 4 | Pending |
+| NOTF-01 | Phase 4 | Pending |
+| NOTF-02 | Phase 4 | Pending |
+| DATA-01 | Phase 1 | Pending |
+| DATA-02 | Phase 2 | Pending |
+| UX-01 | Phase 2 | Pending |
+| UX-02 | Phase 1 | Pending |
+| UX-03 | Phase 2 | Pending |
 
 **Coverage:**
 - v1 requirements: 20 total
-- Mapped to phases: 0
-- Unmapped: 20 (awaiting roadmap)
+- Mapped to phases: 20
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-02-04*
-*Last updated: 2026-02-04 after initial definition*
+*Last updated: 2026-02-04 after roadmap creation*
