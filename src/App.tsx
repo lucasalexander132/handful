@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTheme } from "next-themes";
 import { db } from './db/schema';
 import { addFoodLog, getTodayFoodLogs, type FoodLog } from './db/operations';
 import { downloadBackup } from './db/backup';
@@ -8,7 +9,11 @@ import { setItem, getItem } from './lib/storage';
 function App() {
   const [logs, setLogs] = useState<FoodLog[]>([]);
   const [dbReady, setDbReady] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const isPersisted = usePersistentStorage();
+  const { theme, setTheme } = useTheme();
+
+  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
     // Initialize database connection
@@ -39,13 +44,23 @@ function App() {
     alert(`Storage test: ${value} (check localStorage in DevTools)`);
   }
 
-  return (
-    <div className="flex flex-col items-center justify-center min-h-screen gap-4 p-4">
-      <h1 className="text-4xl font-bold">Handful</h1>
+  if (!mounted) return null;
 
-      <div className="text-sm">
+  return (
+    <div className="flex flex-col items-center justify-center min-h-screen gap-4 p-4 bg-background text-foreground">
+      <h1 className="text-4xl font-bold text-primary">Handful</h1>
+
+      <div className="text-sm text-muted-foreground">
+        <p>Theme: {theme}</p>
         <p>Storage persisted: {isPersisted === null ? 'checking...' : isPersisted ? '✓ Yes' : '✗ No'}</p>
       </div>
+
+      <button
+        onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+        className="px-4 py-2 bg-primary text-primary-foreground rounded touch-target"
+      >
+        Toggle Theme
+      </button>
 
       {dbReady ? (
         <div className="flex flex-col gap-2">
