@@ -10,28 +10,29 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 2 of 4 (Core Tracking Loop)
-Plan: 0 of TBD
-Status: Ready to plan
-Last activity: 2026-02-04 — Phase 1 complete ✓
+Plan: 1 of 8
+Status: In progress
+Last activity: 2026-02-04 — Completed 02-01-PLAN.md
 
-Progress: [██░░░░░░░░] 25%
+Progress: [███░░░░░░░] 30%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 6
+- Total plans completed: 7
 - Average duration: 4 min
-- Total execution time: ~25 min
+- Total execution time: ~27 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
+| 02-core-tracking-loop | 1 | ~2 min | ~2 min |
 
 **Recent Trend:**
-- Last 6 plans: 01-01, 01-02, 01-03, 01-04, 01-05, 01-06
-- Trend: Consistent fast execution with parallel waves
+- Last 6 plans: 01-02, 01-03, 01-04, 01-05, 01-06, 02-01
+- Trend: Fast execution continuing, yolo mode active
 
 *Updated after each plan completion*
 
@@ -62,14 +63,24 @@ Recent decisions affecting current work:
 - Safe area insets via CSS env() for notched devices
 - State-based routing: Simple Screen enum
 
-### What's Built (Phase 1)
+**From Phase 2:**
+- Bottom tab navigation over floating action button: Better mobile ergonomics
+- Vaul drawer library for bottom sheet: Native gesture support
+- Non-modal drawer (modal={false}): Dashboard visible during add flow
+- Elevated Add button styling: Primary action prominence
 
+### What's Built
+
+**Phase 1 - Foundation & Data Persistence:**
 - **01-01**: Vite 7 + React 19 + Capacitor 8 scaffold with PWA
 - **01-02**: Earthy design system, Nunito typography, theme provider, shadcn components
 - **01-03**: Dexie IndexedDB, backup/restore, persistent storage hooks
 - **01-04**: App shell with safe areas, offline indicator, onboarding carousel
 - **01-05**: Main screen with empty state, settings screen with backup/restore
 - **01-06**: Human verification checkpoint passed ✓
+
+**Phase 2 - Core Tracking Loop:**
+- **02-01**: Bottom navigation (Today/Add/History) with Vaul bottom sheet infrastructure
 
 ### Pending Todos
 
@@ -84,6 +95,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 (Phase 1 complete)
-Stopped at: Phase 1 verified, ready to plan Phase 2
+Last session: 2026-02-04 17:59 UTC
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None
