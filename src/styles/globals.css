@@ -1,0 +1,101 @@
+/* src/styles/globals.css */
+/* Source: https://ui.shadcn.com/docs/theming */
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Font family */
+    --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+
+    /* Earthy Light Theme */
+    --background: 40 20% 98%;        /* Off-white with warm undertone */
+    --foreground: 25 15% 15%;        /* Warm dark brown */
+
+    --card: 35 25% 95%;
+    --card-foreground: 25 15% 15%;
+
+    --primary: 150 20% 35%;          /* Smokey Jade #4A635D */
+    --primary-foreground: 40 20% 98%;
+
+    --secondary: 25 35% 45%;         /* Terracotta #CB6843 */
+    --secondary-foreground: 40 20% 98%;
+
+    --accent: 45 60% 55%;            /* Complex Ochre #E6B35A */
+    --accent-foreground: 25 15% 15%;
+
+    --muted: 35 15% 90%;
+    --muted-foreground: 25 10% 45%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 40 20% 98%;
+
+    --border: 35 15% 85%;
+    --input: 35 15% 85%;
+    --ring: 150 20% 35%;
+
+    --radius: 0.75rem;               /* Rounded, friendly */
+  }
+
+  .dark {
+    /* Font family */
+    --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+
+    /* Earthy Dark Theme */
+    --background: 25 15% 10%;        /* Deep warm brown */
+    --foreground: 35 20% 90%;        /* Warm off-white */
+
+    --card: 25 15% 15%;
+    --card-foreground: 35 20% 90%;
+
+    --primary: 150 25% 45%;          /* Lighter Jade for dark mode */
+    --primary-foreground: 25 15% 10%;
+
+    --secondary: 20 40% 50%;         /* Lighter Terracotta */
+    --secondary-foreground: 25 15% 10%;
+
+    --accent: 45 55% 50%;            /* Slightly muted Ochre */
+    --accent-foreground: 25 15% 10%;
+
+    --muted: 25 12% 20%;
+    --muted-foreground: 35 15% 65%;
+
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 35 20% 90%;
+
+    --border: 25 12% 25%;
+    --input: 25 12% 25%;
+    --ring: 150 25% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Ensure 44px minimum touch targets */
+@layer components {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .touch-target-lg {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+}
