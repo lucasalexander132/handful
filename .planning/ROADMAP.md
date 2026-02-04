@@ -12,7 +12,7 @@ This roadmap delivers a mobile-first mindful eating tracker using a simplified "
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & Data Persistence** - Mobile-first PWA with reliable local storage
+- [x] **Phase 1: Foundation & Data Persistence** - Mobile-first PWA with reliable local storage ✓
 - [ ] **Phase 2: Core Tracking Loop** - Handful and hunger logging with streak system
 - [ ] **Phase 3: Weight & Visualization** - Weight tracking with trend smoothing
 - [ ] **Phase 4: Insights & Reflections** - Statistics, weekly reflections, and notifications
@@ -32,12 +32,12 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 6 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Project scaffolding with Vite, Capacitor, and PWA config
-- [ ] 01-02-PLAN.md — Earthy design system with shadcn components
-- [ ] 01-03-PLAN.md — Database layer with Dexie and backup/restore
-- [ ] 01-04-PLAN.md — App shell with onboarding carousel
-- [ ] 01-05-PLAN.md — Main screen and settings screen
-- [ ] 01-06-PLAN.md — Human verification checkpoint
+- [x] 01-01-PLAN.md — Project scaffolding with Vite, Capacitor, and PWA config
+- [x] 01-02-PLAN.md — Earthy design system with shadcn components
+- [x] 01-03-PLAN.md — Database layer with Dexie and backup/restore
+- [x] 01-04-PLAN.md — App shell with onboarding carousel
+- [x] 01-05-PLAN.md — Main screen and settings screen
+- [x] 01-06-PLAN.md — Human verification checkpoint
 
 ### Phase 2: Core Tracking Loop
 **Goal**: User can log handfuls and hunger levels throughout the day with quick-add interface and see streak progress
@@ -94,7 +94,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Persistence | 0/6 | Planned | - |
+| 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
 | 2. Core Tracking Loop | 0/TBD | Not started | - |
 | 3. Weight & Visualization | 0/TBD | Not started | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |

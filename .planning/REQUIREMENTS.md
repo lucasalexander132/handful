@@ -99,10 +99,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | WEEK-02 | Phase 4 | Pending |
 | NOTF-01 | Phase 4 | Pending |
 | NOTF-02 | Phase 4 | Pending |
-| DATA-01 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 2 | Pending |
 | UX-01 | Phase 2 | Pending |
-| UX-02 | Phase 1 | Pending |
+| UX-02 | Phase 1 | Complete |
 | UX-03 | Phase 2 | Pending |
 
 **Coverage:**
