@@ -1,16 +1,18 @@
 import { useEffect, useState } from 'react';
 import { useTheme } from "next-themes";
 import { db } from './db/schema';
-import { addFoodLog, getTodayFoodLogs, type FoodLog } from './db/operations';
+import { addFoodLog } from './db/operations';
 import { downloadBackup } from './db/backup';
-import { usePersistentStorage } from './hooks/usePersistentStorage';
+import { usePersistentStorage, useTodayFoodLogs, useOnboardingComplete, useTodayHandfulTotal } from './hooks';
 import { setItem, getItem } from './lib/storage';
 
 function App() {
-  const [logs, setLogs] = useState<FoodLog[]>([]);
   const [dbReady, setDbReady] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const logs = useTodayFoodLogs(); // Live query - auto-updates when data changes
+  const totalHandfuls = useTodayHandfulTotal();
   const isPersisted = usePersistentStorage();
+  const { isComplete, isLoading, completeOnboarding, resetOnboarding } = useOnboardingComplete();
   const { theme, setTheme } = useTheme();
 
   useEffect(() => setMounted(true), []);
@@ -19,18 +21,12 @@ function App() {
     // Initialize database connection
     db.open().then(() => {
       setDbReady(true);
-      loadLogs();
     });
   }, []);
 
-  async function loadLogs() {
-    const todayLogs = await getTodayFoodLogs();
-    setLogs(todayLogs);
-  }
-
   async function handleAddLog() {
     await addFoodLog('carbs-protein', 1);
-    await loadLogs();
+    // No need to reload - useTodayFoodLogs hook auto-updates
   }
 
   async function handleDownloadBackup() {
@@ -50,9 +46,11 @@ function App() {
     <div className="flex flex-col items-center justify-center min-h-screen gap-4 p-4 bg-background text-foreground">
       <h1 className="text-4xl font-bold text-primary">Handful</h1>
 
-      <div className="text-sm text-muted-foreground">
+      <div className="text-sm text-muted-foreground space-y-1">
         <p>Theme: {theme}</p>
         <p>Storage persisted: {isPersisted === null ? 'checking...' : isPersisted ? '✓ Yes' : '✗ No'}</p>
+        <p>Onboarding: {isLoading ? 'loading...' : isComplete ? '✓ Complete' : '✗ Not complete'}</p>
+        <p>Today's handful total: {totalHandfuls ?? 'loading...'}</p>
       </div>
 
       <button
@@ -85,9 +83,23 @@ function App() {
             Test: Storage (localStorage)
           </button>
 
+          <button
+            onClick={completeOnboarding}
+            className="px-4 py-2 bg-yellow-500 text-white rounded hover:bg-yellow-600"
+          >
+            Test: Complete Onboarding
+          </button>
+
+          <button
+            onClick={resetOnboarding}
+            className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600"
+          >
+            Test: Reset Onboarding
+          </button>
+
           <div className="mt-4">
-            <h2 className="text-xl font-semibold mb-2">Today's Logs: {logs.length}</h2>
-            {logs.map(log => (
+            <h2 className="text-xl font-semibold mb-2">Today's Logs: {logs?.length ?? 0}</h2>
+            {logs && logs.map(log => (
               <div key={log.id} className="text-sm">
                 {log.category}: {log.handfuls} handful(s) at {new Date(log.timestamp).toLocaleTimeString()}
               </div>
