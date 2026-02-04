@@ -4,7 +4,7 @@ import { OnboardingCarousel } from "@/components/onboarding";
 import { MainScreen } from "@/components/main-screen";
 import { SettingsScreen } from "@/components/settings";
 import { BottomNav } from "@/components/navigation";
-import { AddHandfulSheet } from "@/components/tracking";
+import { AddHandfulSheet, HistoryScreen } from "@/components/tracking";
 import { useOnboardingComplete } from "@/hooks";
 
 type Screen = 'today' | 'history' | 'settings';
@@ -44,9 +44,7 @@ function App() {
         <MainScreen onOpenSettings={() => setCurrentScreen('settings')} />
       )}
       {currentScreen === 'history' && (
-        <div className="flex-1 flex items-center justify-center p-4">
-          <p className="text-muted-foreground">History view coming in a future plan</p>
-        </div>
+        <HistoryScreen />
       )}
       {currentScreen === 'settings' && (
         <SettingsScreen onBack={() => setCurrentScreen('today')} onViewTutorial={resetOnboarding} />
