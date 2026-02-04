@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 1 of 4 (Foundation & Data Persistence)
-Plan: 4 of 6 (01-01, 01-02, 01-03, 01-04 complete)
+Plan: 5 of 6 (01-01 through 01-05 complete)
 Status: In progress
-Last activity: 2026-02-04 — Completed 01-04-PLAN.md (App Shell & Onboarding)
+Last activity: 2026-02-04 — Completed 01-05-PLAN.md (Main & Settings UI)
 
-Progress: [████░░░░░░] 40%
+Progress: [████░░░░░░] 50%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
+- Total plans completed: 5
 - Average duration: 4 min
-- Total execution time: 0.28 hours
+- Total execution time: 0.32 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-foundation-data-persistence | 4 | 17 min | 4.25 min |
+| 01-foundation-data-persistence | 5 | 19 min | 3.8 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (5 min), 01-02 (7 min), 01-03 (3 min), 01-04 (2 min)
-- Trend: Accelerating execution speed
+- Last 5 plans: 01-01 (5 min), 01-02 (7 min), 01-03 (3 min), 01-04 (2 min), 01-05 (2 min)
+- Trend: Consistent fast execution, averaging under 4 minutes per plan
 
 *Updated after each plan completion*
 
@@ -76,6 +76,13 @@ Recent decisions affecting current work:
 - 3 slides minimum: Welcome, Categories (3 types), Awareness thresholds (6/8/10)
 - AppShell wraps all screens for consistent safe areas and offline detection
 
+**From 01-05 (Main & Settings UI):**
+- State-based routing: Simple Screen enum instead of router library
+- Empty state messaging: Friendly prompt with category reminder
+- Backup/restore UI: Prominent placement in settings for iOS data protection
+- Theme toggle: Light/Dark/Auto with immediate visual feedback
+- Tutorial re-view: Resets onboarding state to show carousel again
+
 ### Pending Todos
 
 None yet.
@@ -90,6 +97,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 16:15:06 (plan execution)
-Stopped at: Completed 01-04-PLAN.md (App Shell & Onboarding)
+Last session: 2026-02-04 16:20:05 (plan execution)
+Stopped at: Completed 01-05-PLAN.md (Main & Settings UI)
 Resume file: None
