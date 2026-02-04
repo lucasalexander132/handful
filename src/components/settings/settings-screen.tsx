@@ -3,18 +3,13 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { ThemeToggle } from './theme-toggle';
 import { BackupRestore } from './backup-restore';
-import { useOnboardingComplete } from '@/hooks';
 
 interface SettingsScreenProps {
   onBack: () => void;
+  onViewTutorial: () => void;
 }
 
-export function SettingsScreen({ onBack }: SettingsScreenProps) {
-  const { resetOnboarding } = useOnboardingComplete();
-
-  const handleViewTutorial = async () => {
-    await resetOnboarding();
-  };
+export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) {
 
   return (
     <div className="flex-1 flex flex-col">
@@ -46,7 +41,7 @@ export function SettingsScreen({ onBack }: SettingsScreenProps) {
           <CardContent>
             <Button
               variant="outline"
-              onClick={handleViewTutorial}
+              onClick={onViewTutorial}
               className="w-full"
             >
               <BookOpen className="h-4 w-4 mr-2" />

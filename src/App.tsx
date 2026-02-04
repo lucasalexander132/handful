@@ -8,7 +8,7 @@ import { useOnboardingComplete } from "@/hooks";
 type Screen = 'main' | 'settings';
 
 function App() {
-  const { isComplete, isLoading, completeOnboarding } = useOnboardingComplete();
+  const { isComplete, isLoading, completeOnboarding, resetOnboarding } = useOnboardingComplete();
   const [mounted, setMounted] = useState(false);
   const [currentScreen, setCurrentScreen] = useState<Screen>('main');
 
@@ -41,7 +41,7 @@ function App() {
         <MainScreen onOpenSettings={() => setCurrentScreen('settings')} />
       )}
       {currentScreen === 'settings' && (
-        <SettingsScreen onBack={() => setCurrentScreen('main')} />
+        <SettingsScreen onBack={() => setCurrentScreen('main')} onViewTutorial={resetOnboarding} />
       )}
     </AppShell>
   );
