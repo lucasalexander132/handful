@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Capacitor native build artifacts
+android/.gradle
+android/app/build
+ios/App/Pods
+ios/App/build
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

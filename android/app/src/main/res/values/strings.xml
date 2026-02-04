@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Handful</string>
+    <string name="title_activity_main">Handful</string>
+    <string name="package_name">com.handful.app</string>
+    <string name="custom_url_scheme">com.handful.app</string>
+</resources>
