@@ -72,3 +72,16 @@ export async function getTodayHandfulTotal(): Promise<number> {
     return sum + (log.handfuls * points);
   }, 0);
 }
+
+// Delete hunger log by ID
+export async function deleteHungerLog(id: number): Promise<void> {
+  return db.hungerLogs.delete(id);
+}
+
+// Format timestamp for display (e.g., "2:34 PM")
+export function formatLogTime(timestamp: number): string {
+  return new Date(timestamp).toLocaleTimeString([], {
+    hour: 'numeric',
+    minute: '2-digit',
+  });
+}
