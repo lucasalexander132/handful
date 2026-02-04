@@ -51,10 +51,17 @@ Plans:
   5. User can navigate to view and edit past days' entries
   6. User sees onboarding explanation of handful concept on first launch
   7. User can export all data to JSON/CSV for backup
-**Plans**: TBD
+**Plans**: 8 plans
 
 Plans:
-- [ ] 02-01: TBD during planning
+- [ ] 02-01-PLAN.md — Bottom navigation and add sheet infrastructure
+- [ ] 02-02-PLAN.md — Date utilities and day navigation
+- [ ] 02-03-PLAN.md — Streak calculation and badge
+- [ ] 02-04-PLAN.md — Quick-add flow with type buttons and hunger input
+- [ ] 02-05-PLAN.md — Dashboard redesign with hero total and zone
+- [ ] 02-06-PLAN.md — History screen with view and delete
+- [ ] 02-07-PLAN.md — CSV export functionality
+- [ ] 02-08-PLAN.md — Human verification checkpoint
 
 ### Phase 3: Weight & Visualization
 **Goal**: User can track daily weight and see trend visualization with smoothing to avoid fluctuation discouragement
@@ -95,6 +102,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
-| 2. Core Tracking Loop | 0/TBD | Not started | - |
+| 2. Core Tracking Loop | 0/8 | Ready to execute | - |
 | 3. Weight & Visualization | 0/TBD | Not started | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |
