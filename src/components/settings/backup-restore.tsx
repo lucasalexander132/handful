@@ -1,13 +1,15 @@
 import { useState, useRef } from 'react';
-import { Download, Upload, AlertCircle, CheckCircle } from 'lucide-react';
+import { Download, Upload, AlertCircle, CheckCircle, FileSpreadsheet } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { downloadBackup, restoreFromFile } from '@/db/backup';
+import { exportToCSV } from '@/lib/export';
 
 export function BackupRestore() {
   const [isExporting, setIsExporting] = useState(false);
   const [isImporting, setIsImporting] = useState(false);
   const [message, setMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
+  const [csvStatus, setCsvStatus] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleExport = async () => {
@@ -47,6 +49,17 @@ export function BackupRestore() {
     // Reset file input
     if (fileInputRef.current) {
       fileInputRef.current.value = '';
+    }
+  };
+
+  const handleExportCSV = async () => {
+    try {
+      await exportToCSV();
+      setCsvStatus('CSV exported successfully');
+      setTimeout(() => setCsvStatus(null), 3000);
+    } catch (error) {
+      setCsvStatus('Export failed');
+      setTimeout(() => setCsvStatus(null), 3000);
     }
   };
 
@@ -108,6 +121,23 @@ export function BackupRestore() {
         <p className="text-xs text-muted-foreground">
           Tip: Create regular backups, especially before iOS updates.
         </p>
+
+        <div className="space-y-2">
+          <Button
+            variant="outline"
+            className="w-full"
+            onClick={handleExportCSV}
+          >
+            <FileSpreadsheet className="h-4 w-4 mr-2" />
+            Export as CSV
+          </Button>
+          {csvStatus && (
+            <p className="text-sm text-muted-foreground text-center">{csvStatus}</p>
+          )}
+          <p className="text-xs text-muted-foreground">
+            Export all data as spreadsheet-compatible CSV
+          </p>
+        </div>
       </CardContent>
     </Card>
   );
