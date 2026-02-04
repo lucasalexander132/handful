@@ -50,3 +50,31 @@ export function useTodayHandfulTotal() {
     return sum + (log.handfuls * points);
   }, 0);
 }
+
+// Hook for food logs on a specific date
+export function useFoodLogsByDate(date: string) {
+  return useLiveQuery(
+    () => db.foodLogs.where('date').equals(date).toArray(),
+    [date]
+  );
+}
+
+// Hook for hunger logs on a specific date
+export function useHungerLogsByDate(date: string) {
+  return useLiveQuery(
+    () => db.hungerLogs.where('date').equals(date).toArray(),
+    [date]
+  );
+}
+
+// Hook for handful total on a specific date
+export function useHandfulTotalByDate(date: string) {
+  const logs = useFoodLogsByDate(date);
+  if (logs === undefined) return undefined;
+
+  return logs.reduce((sum, log) => {
+    const points = log.category === 'fruits-veggies' ? 0 :
+                   log.category === 'carbs-protein' ? 1 : 2;
+    return sum + (log.handfuls * points);
+  }, 0);
+}
