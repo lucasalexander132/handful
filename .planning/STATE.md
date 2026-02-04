@@ -10,29 +10,29 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 2 of 4 (Core Tracking Loop)
-Plan: 3 of 8
+Plan: 5 of 8
 Status: In progress
-Last activity: 2026-02-04 — Completed 02-02-PLAN.md
+Last activity: 2026-02-04 — Completed 02-05-PLAN.md
 
-Progress: [██████░░░░] 64%
+Progress: [███████░░░] 71%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 9
+- Total plans completed: 11
 - Average duration: 4 min
-- Total execution time: ~35 min
+- Total execution time: ~45 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
-| 02-core-tracking-loop | 3 | ~10 min | ~3 min |
+| 02-core-tracking-loop | 5 | ~20 min | ~4 min |
 
 **Recent Trend:**
-- Last 6 plans: 01-04, 01-05, 01-06, 02-01, 02-02, 02-03
-- Trend: Fast execution continuing, yolo mode active, parallel wave completion
+- Last 6 plans: 01-06, 02-01, 02-02, 02-03, 02-04, 02-05
+- Trend: Consistent 4-5 min execution, yolo mode active, wave 2 progressing
 
 *Updated after each plan completion*
 
@@ -73,6 +73,9 @@ Recent decisions affecting current work:
 - Terracotta color when active today: Warm positive reinforcement without pressure
 - Local timezone for dates (not UTC): Prevents midnight boundary bugs
 - Future date navigation blocked: No empty future days shown
+- Hero total in text-7xl: Large and prominent for quick visual scanning
+- Zone indicator neutral text: "Under 6" / "6-10" / "Over 10" — informational only, no judgment
+- Streak badge in header: Persistent visibility next to settings icon
 
 ### What's Built
 
@@ -88,6 +91,8 @@ Recent decisions affecting current work:
 - **02-01**: Bottom navigation (Today/Add/History) with Vaul bottom sheet infrastructure
 - **02-02**: Date navigation system with local timezone handling, DayNavigator component
 - **02-03**: Streak tracking with 1-day grace period, flame badge component
+- **02-04**: Quick-add flow with HandfulTypeButton and HungerInput components
+- **02-05**: TodayDashboard with hero total (text-7xl), zone indicator, streak badge in header
 
 ### Pending Todos
 
@@ -102,6 +107,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 18:01 UTC
-Stopped at: Completed 02-02-PLAN.md
+Last session: 2026-02-04 18:08 UTC
+Stopped at: Completed 02-05-PLAN.md
 Resume file: None
