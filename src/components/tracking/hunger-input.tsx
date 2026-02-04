@@ -10,7 +10,7 @@ export function HungerInput({ onSelect }: HungerInputProps) {
   return (
     <div className="space-y-4">
       <div className="text-center">
-        <p className="font-medium">How hungry are you?</p>
+        <p className="font-medium">Are you Hungry?</p>
         <p className="text-sm text-muted-foreground">Tap to log and save</p>
       </div>
 

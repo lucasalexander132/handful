@@ -34,8 +34,9 @@ export function AddHandfulSheet({ open, onOpenChange }: AddHandfulSheetProps) {
       await addFoodLog(selectedCategory, 1);
       await addHungerLog(level);
 
-      // Reset for next log (sheet stays open per user decision)
+      // Close sheet and reset after logging
       setSelectedCategory(null);
+      onOpenChange(false);
     } finally {
       setIsLogging(false);
     }
