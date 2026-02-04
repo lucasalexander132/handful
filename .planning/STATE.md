@@ -10,29 +10,29 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 2 of 4 (Core Tracking Loop)
-Plan: 5 of 8
+Plan: 7 of 8
 Status: In progress
-Last activity: 2026-02-04 — Completed 02-04-PLAN.md
+Last activity: 2026-02-04 — Completed 02-07-PLAN.md
 
-Progress: [████████░░] 79%
+Progress: [█████████░] 93%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 11
+- Total plans completed: 13
 - Average duration: 4 min
-- Total execution time: ~47 min
+- Total execution time: ~52 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
-| 02-core-tracking-loop | 5 | ~22 min | ~4 min |
+| 02-core-tracking-loop | 7 | ~27 min | ~4 min |
 
 **Recent Trend:**
-- Last 6 plans: 02-01, 02-02, 02-03, 02-04, 02-05, [next]
-- Trend: Consistent 2-5 min execution, yolo mode active, wave 2 complete
+- Last 6 plans: 02-03, 02-04, 02-05, 02-06, 02-07, [next]
+- Trend: Consistent 2-5 min execution, yolo mode active, wave 3 nearing completion
 
 *Updated after each plan completion*
 
@@ -80,6 +80,11 @@ Recent decisions affecting current work:
 - Sheet stays open after logging: Enables rapid multi-logging without reopening
 - No point values on type buttons: Just category names for cleaner interface
 - Color-coded type buttons: Green=F&V, Amber=C&P, Orange=T&C (abstract solid colors)
+- Delete available for today's entries only: Tap delete button (not swipe-to-delete for MVP)
+- Food and hunger logs shown together, sorted by timestamp: Combined chronological view
+- BOM prefix for Excel CSV compatibility: Ensures UTF-8 displays correctly on Windows
+- All log types in one CSV file: Simpler for users, easy to filter by type column
+- Date in filename for organization: Consistent with JSON backup naming
 
 ### What's Built
 
@@ -97,6 +102,8 @@ Recent decisions affecting current work:
 - **02-03**: Streak tracking with 1-day grace period, flame badge component
 - **02-04**: Quick-add flow with HandfulTypeButton and HungerInput components
 - **02-05**: TodayDashboard with hero total (text-7xl), zone indicator, streak badge in header
+- **02-06**: History screen with log items, delete functionality, empty state
+- **02-07**: CSV export with PapaParse, BOM for Excel, all log types in one file
 
 ### Pending Todos
 
@@ -111,6 +118,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 18:03 UTC
-Stopped at: Completed 02-04-PLAN.md
+Last session: 2026-02-04 18:10 UTC
+Stopped at: Completed 02-07-PLAN.md
 Resume file: None
