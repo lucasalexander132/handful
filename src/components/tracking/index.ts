@@ -11,3 +11,4 @@ export { HistoryScreen } from './history-screen';
 export { WeightKeypad } from './weight-keypad';
 export { WeightChart } from './weight-chart';
 export { WeightRangeSelector } from './weight-range-selector';
+export { FluctuationMessage } from './fluctuation-message';

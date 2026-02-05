@@ -1,8 +1,19 @@
+import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { DayNavigator } from './day-navigator';
 import { FoodLogItem } from './food-log-item';
 import { HungerLogItem } from './hunger-log-item';
-import { useDateNavigation, useFoodLogsByDate, useHungerLogsByDate } from '@/hooks';
+import { WeightChart } from './weight-chart';
+import { WeightRangeSelector } from './weight-range-selector';
+import { FluctuationMessage } from './fluctuation-message';
+import {
+  useDateNavigation,
+  useFoodLogsByDate,
+  useHungerLogsByDate,
+  useTodayWeight,
+  useWeightHistory,
+  useWeightUnit,
+} from '@/hooks';
 import { isToday } from '@/lib/date-utils';
 
 export function HistoryScreen() {
@@ -11,11 +22,22 @@ export function HistoryScreen() {
     setSelectedDate,
   } = useDateNavigation();
 
+  const [chartRange, setChartRange] = useState(30); // Default 30 days
+
   const foodLogs = useFoodLogsByDate(selectedDate);
   const hungerLogs = useHungerLogsByDate(selectedDate);
+  const todayWeightLog = useTodayWeight();
+  const recentWeights = useWeightHistory(2);
+  const { unit } = useWeightUnit();
 
   const isLoading = foodLogs === undefined || hungerLogs === undefined;
   const canDelete = isToday(selectedDate);  // Only delete today's entries
+
+  // Derive yesterday's weight from last 2 days of history
+  const todayWeight = todayWeightLog?.weight ?? null;
+  const yesterdayWeight = recentWeights
+    ? recentWeights.find((w) => w.date !== todayWeightLog?.date)?.weight ?? null
+    : null;
 
   // Combine and sort all logs by timestamp
   const allLogs = [
@@ -36,6 +58,26 @@ export function HistoryScreen() {
 
       {/* Main content */}
       <main className="flex-1 p-4 pb-20 overflow-y-auto">
+        {/* Weight chart section — always visible regardless of selected date */}
+        <div className="mb-4">
+          <div className="flex items-center justify-between mb-2">
+            <h2 className="text-lg font-semibold">Weight Trend</h2>
+            <WeightRangeSelector
+              selectedRange={chartRange}
+              onRangeChange={setChartRange}
+            />
+          </div>
+          <WeightChart days={chartRange} />
+          {todayWeight !== null && (
+            <FluctuationMessage
+              todayWeight={todayWeight}
+              yesterdayWeight={yesterdayWeight}
+              unit={unit}
+            />
+          )}
+        </div>
+
+        {/* Log entries section — filtered by selected date */}
         {isLoading ? (
           <div className="animate-pulse space-y-4">
             {[1, 2, 3].map(i => (
