@@ -15,7 +15,7 @@ export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) 
   const { unit, setUnit, isLoaded } = useWeightUnit();
 
   return (
-    <div className="flex-1 flex flex-col">
+    <div className="flex-1 flex flex-col min-h-0">
       {/* Header */}
       <header className="flex items-center gap-3 p-4 border-b border-border">
         <Button
@@ -31,7 +31,7 @@ export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) 
       </header>
 
       {/* Settings content */}
-      <main className="flex-1 p-4 space-y-4 overflow-auto">
+      <main className="flex-1 min-h-0 p-4 space-y-4 overflow-y-auto">
         <ThemeToggle />
 
         {/* Weight unit preference */}

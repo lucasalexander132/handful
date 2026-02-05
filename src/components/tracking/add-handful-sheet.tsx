@@ -59,16 +59,16 @@ export function AddHandfulSheet({ open, onOpenChange, date }: AddHandfulSheetPro
       await addFoodLog(category, 1, date);
       await addHungerLog(hungerLevel, date);
 
-      setHungerLevel(null);
+      onOpenChange(false);
     } finally {
       setIsLogging(false);
     }
-  }, [hungerLevel, isLogging, date]);
+  }, [hungerLevel, isLogging, date, onOpenChange]);
 
   const handleWeightLog = useCallback(async (weight: number) => {
     await addWeightLog(weight, unit);
-    setStep('choice');
-  }, [unit]);
+    onOpenChange(false);
+  }, [unit, onOpenChange]);
 
   const handleOpenChange = (newOpen: boolean) => {
     if (!newOpen) {
