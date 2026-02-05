@@ -82,20 +82,21 @@ Plans:
 - [x] 03-04-PLAN.md — Human verification checkpoint
 
 ### Phase 4: Insights & Reflections
-**Goal**: User gains behavioral awareness through statistics, weekly reflections, and configurable reminders
+**Goal**: User gains behavioral awareness through weekly statistics, pattern insights, and configurable push notification reminders
 **Depends on**: Phases 2 and 3
-**Requirements**: WEEK-01, WEEK-02, NOTF-01, NOTF-02
+**Requirements**: WEEK-01, NOTF-01, NOTF-02
 **Success Criteria** (what must be TRUE):
-  1. User sees weekly summary stats (average handfuls, weight change) automatically
-  2. User can respond to weekly reflection prompts (what went well / struggled with)
-  3. User sees pattern insights correlating hunger levels with food choices
-  4. User can configure notification times for logging reminders
-  5. User receives push notifications at configured times
-  6. User sees reflection history to track progress over time
-**Plans**: TBD
+  1. User sees weekly summary stats (avg handfuls, avg hunger, weight change, streak) in History screen
+  2. User sees pattern insights (food type breakdown, hunger-food correlation) after 2+ weeks of data
+  3. User can configure morning and evening notification reminder times in Settings
+  4. User receives push notifications at configured times on native platforms
+  5. User is prompted about notifications during onboarding
+**Plans**: 3 plans
 
 Plans:
-- [ ] 04-01: TBD during planning
+- [ ] 04-01-PLAN.md — Weekly summary stats and pattern insights in History screen
+- [ ] 04-02-PLAN.md — Notification reminders with settings and onboarding prompt
+- [ ] 04-03-PLAN.md — Human verification checkpoint
 
 ## Progress
 
@@ -107,4 +108,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
 | 2. Core Tracking Loop | 8/8 | Complete ✓ | 2026-02-05 |
 | 3. Weight & Visualization | 4/4 | Complete ✓ | 2026-02-05 |
-| 4. Insights & Reflections | 0/TBD | Not started | - |
+| 4. Insights & Reflections | 0/3 | Not started | - |
