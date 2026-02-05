@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 3 of 4 (Weight & Visualization)
-Plan: 1 of 4
+Plan: 2 of 4
 Status: In progress
-Last activity: 2026-02-05 — Completed 03-01-PLAN.md
+Last activity: 2026-02-05 — Completed 03-02-PLAN.md
 
-Progress: [████████████░░░░] 75% (15/20 plans)
+Progress: [█████████████░░░] 80% (16/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 15
+- Total plans completed: 16
 - Average duration: ~4 min
-- Total execution time: ~63 min
+- Total execution time: ~65 min
 
 **By Phase:**
 
@@ -29,7 +29,7 @@ Progress: [████████████░░░░] 75% (15/20 plans)
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
-| 03-weight-visualization | 1 | ~3 min | ~3 min |
+| 03-weight-visualization | 2 | ~5 min | ~2.5 min |
 
 *Updated after each plan completion*
 
@@ -90,6 +90,9 @@ Recent decisions affecting current work:
 - Manual chart component over shadcn CLI: Avoids Recharts v2/v3 conflict with React 19
 - Segmented control for lbs/kg toggle: Clearer than dropdown for binary choice
 - Fluctuation thresholds 2.0 lbs / 0.9 kg: Research-backed normal daily fluctuation range
+- String-based weight input state: Prevents floating point display artifacts in keypad
+- Branching choice screen in Add sheet: Log Weight vs Log Food, auto-skips when weight already logged
+- hasEdited flag for pre-fill replacement: First digit press replaces entire pre-filled value
 
 ### What's Built
 
@@ -113,6 +116,7 @@ Recent decisions affecting current work:
 
 **Phase 3 - Weight & Visualization:**
 - **03-01**: EWMA calculation, weight utils, unit hook, chart component, schema v2, settings toggle
+- **03-02**: Custom weight keypad, branching choice screen in Add sheet, auto-skip logic
 
 ### Pending Todos
 
@@ -128,5 +132,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Completed 03-01-PLAN.md
+Stopped at: Completed 03-02-PLAN.md
 Resume file: None
