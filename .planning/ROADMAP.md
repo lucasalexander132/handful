@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Foundation & Data Persistence** - Mobile-first PWA with reliable local storage ✓
 - [x] **Phase 2: Core Tracking Loop** - Handful and hunger logging with streak system ✓
 - [x] **Phase 3: Weight & Visualization** - Weight tracking with trend smoothing ✓
-- [ ] **Phase 4: Insights & Reflections** - Statistics, weekly reflections, and notifications
+- [x] **Phase 4: Insights & Reflections** - Statistics, weekly reflections, and notifications ✓
 
 ## Phase Details
 
@@ -94,9 +94,9 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 04-01-PLAN.md — Weekly summary stats and pattern insights in History screen
-- [ ] 04-02-PLAN.md — Notification reminders with settings and onboarding prompt
-- [ ] 04-03-PLAN.md — Human verification checkpoint
+- [x] 04-01-PLAN.md — Weekly summary stats and pattern insights in History screen
+- [x] 04-02-PLAN.md — Notification reminders with settings and onboarding prompt
+- [x] 04-03-PLAN.md — Human verification checkpoint
 
 ## Progress
 
@@ -108,4 +108,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
 | 2. Core Tracking Loop | 8/8 | Complete ✓ | 2026-02-05 |
 | 3. Weight & Visualization | 4/4 | Complete ✓ | 2026-02-05 |
-| 4. Insights & Reflections | 0/3 | Not started | - |
+| 4. Insights & Reflections | 3/3 | Complete ✓ | 2026-02-05 |

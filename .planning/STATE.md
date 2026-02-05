@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-04)
 
 **Core value:** Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (Fruits & Veggies=0, Carbs & Protein=1, Treats & Cheats=2) and the 6/8/10 thresholds must be clear and fast to use.
-**Current focus:** Phase 4 - Insights & Reflections — In Progress
+**Current focus:** Project Complete
 
 ## Current Position
 
 Phase: 4 of 4 (Insights & Reflections)
-Plan: 2 of 3
-Status: In progress
-Last activity: 2026-02-05 — Completed 04-02-PLAN.md
+Plan: 3 of 3
+Status: Complete
+Last activity: 2026-02-05 — Completed 04-03-PLAN.md (human verification)
 
-Progress: [███████████████░] 95% (19/20 plans)
+Progress: [████████████████] 100% (20/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 19
+- Total plans completed: 20
 - Average duration: ~4 min
-- Total execution time: ~74 min
+- Total execution time: ~75 min
 
 **By Phase:**
 
@@ -30,7 +30,7 @@ Progress: [███████████████░] 95% (19/20 plans)
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
 | 03-weight-visualization | 4 | ~12 min | ~3 min |
-| 04-insights-reflections | 2/3 | ~4 min | ~2 min |
+| 04-insights-reflections | 3 | ~5 min | ~2 min |
 
 *Updated after each plan completion*
 
@@ -104,6 +104,11 @@ Recent decisions affecting current work:
 - On/Off segmented toggle for notifications: matches existing weight unit pattern
 - Two-button onboarding prompt: Enable Reminders / Maybe Later (non-intrusive)
 - Default notification times: 8:00 AM morning (weight), 7:00 PM evening (food)
+- Week starts on Monday (weekStartsOn: 1) for international consistency
+- Weekly summary requires 4+ days with food data to render
+- Pattern insights require 14+ distinct dates (2+ weeks) to appear
+- Hunger-food correlation uses 30-minute timestamp proximity window
+- Stats use neutral presentation: plain numbers, no motivational text
 
 ### What's Built
 
@@ -113,7 +118,7 @@ Recent decisions affecting current work:
 - **01-03**: Dexie IndexedDB, backup/restore, persistent storage hooks
 - **01-04**: App shell with safe areas, offline indicator, onboarding carousel
 - **01-05**: Main screen with empty state, settings screen with backup/restore
-- **01-06**: Human verification checkpoint passed ✓
+- **01-06**: Human verification checkpoint passed
 
 **Phase 2 - Core Tracking Loop:**
 - **02-01**: Bottom navigation (Today/Add/History) with Vaul bottom sheet infrastructure
@@ -123,31 +128,29 @@ Recent decisions affecting current work:
 - **02-05**: TodayDashboard with hero total (text-7xl), zone indicator, streak badge in header
 - **02-06**: History screen with log items, delete functionality, empty state
 - **02-07**: CSV export with PapaParse, BOM for Excel, all log types in one file
-- **02-08**: Human verification passed ✓ — fixed mobile scroll and multi-log issues
+- **02-08**: Human verification passed — fixed mobile scroll and multi-log issues
 
 **Phase 3 - Weight & Visualization:**
 - **03-01**: EWMA calculation, weight utils, unit hook, chart component, schema v2, settings toggle
 - **03-02**: Custom weight keypad, branching choice screen in Add sheet, auto-skip logic
 - **03-03**: Weight chart with EWMA trend line, range selector, fluctuation education messages
-- **03-04**: Human verification passed ✓ — fixed sheet close behavior, settings scroll, range dropdown
+- **03-04**: Human verification passed — fixed sheet close behavior, settings scroll, range dropdown
 
 **Phase 4 - Insights & Reflections:**
 - **04-01**: Weekly summary card and pattern insights on History screen
 - **04-02**: Notification reminders with Capacitor LocalNotifications, settings UI, onboarding prompt
+- **04-03**: Human verification passed — all Phase 4 features confirmed working, no regressions
 
 ### Pending Todos
 
-None yet.
+None — project complete.
 
 ### Blockers/Concerns
 
-**From Research:**
-- Phase 2: ✅ Implemented 1-day grace period for streaks
-- Phase 3: ✅ EWMA trend smoothing displayed prominently in chart (03-03 complete)
-- Phase 4: Reflection prompts need behavior change research — avoid triggering disordered eating
+None — all phases complete and verified.
 
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Completed 04-02-PLAN.md
+Stopped at: Project complete (all 20/20 plans executed and verified)
 Resume file: None
