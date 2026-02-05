@@ -8,6 +8,11 @@ export const StorageKeys = {
   PREFERRED_UNIT: 'preferredUnit',
   FLUCTUATION_DISMISSED: 'fluctuationDismissed',
   FLUCTUATION_LAST_SHOWN: 'fluctuationLastShown',
+  NOTIFICATIONS_ENABLED: 'notificationsEnabled',
+  MORNING_REMINDER_HOUR: 'morningReminderHour',
+  MORNING_REMINDER_MINUTE: 'morningReminderMinute',
+  EVENING_REMINDER_HOUR: 'eveningReminderHour',
+  EVENING_REMINDER_MINUTE: 'eveningReminderMinute',
 } as const;
 
 // Check if we're running in a native Capacitor environment

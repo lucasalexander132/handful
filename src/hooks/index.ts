@@ -8,3 +8,4 @@ export { useWeightUnit } from './useWeightUnit';
 export type { WeightUnit } from './useWeightUnit';
 export { useWeeklySummary } from './useWeeklySummary';
 export { usePatternInsights } from './usePatternInsights';
+export { useNotifications } from './useNotifications';
