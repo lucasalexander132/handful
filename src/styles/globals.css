@@ -37,6 +37,10 @@
     --ring: 150 20% 35%;
 
     --radius: 0.75rem;               /* Rounded, friendly */
+
+    /* Chart colors */
+    --chart-trend: 150 20% 35%;      /* Matches primary/Smokey Jade */
+    --chart-raw: 25 10% 55%;         /* Warm muted brown */
   }
 
   .dark {
@@ -68,6 +72,10 @@
     --border: 25 12% 25%;
     --input: 25 12% 25%;
     --ring: 150 25% 45%;
+
+    /* Chart colors — dark mode */
+    --chart-trend: 150 25% 45%;
+    --chart-raw: 35 15% 55%;
   }
 }
 
@@ -111,4 +119,6 @@
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
+  --color-chart-trend: hsl(var(--chart-trend));
+  --color-chart-raw: hsl(var(--chart-raw));
 }

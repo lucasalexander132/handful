@@ -3,6 +3,8 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { ThemeToggle } from './theme-toggle';
 import { BackupRestore } from './backup-restore';
+import { useWeightUnit } from '@/hooks';
+import { cn } from '@/lib/utils';
 
 interface SettingsScreenProps {
   onBack: () => void;
@@ -10,6 +12,7 @@ interface SettingsScreenProps {
 }
 
 export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) {
+  const { unit, setUnit, isLoaded } = useWeightUnit();
 
   return (
     <div className="flex-1 flex flex-col">
@@ -30,6 +33,42 @@ export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) 
       {/* Settings content */}
       <main className="flex-1 p-4 space-y-4 overflow-auto">
         <ThemeToggle />
+
+        {/* Weight unit preference */}
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-lg">Weight Unit</CardTitle>
+            <CardDescription>Choose your preferred unit for weight tracking</CardDescription>
+          </CardHeader>
+          <CardContent>
+            {isLoaded && (
+              <div className="flex rounded-lg border border-border overflow-hidden">
+                <button
+                  onClick={() => setUnit('lbs')}
+                  className={cn(
+                    'flex-1 min-h-[44px] text-sm font-semibold transition-colors',
+                    unit === 'lbs'
+                      ? 'bg-primary text-primary-foreground'
+                      : 'bg-muted text-muted-foreground'
+                  )}
+                >
+                  lbs
+                </button>
+                <button
+                  onClick={() => setUnit('kg')}
+                  className={cn(
+                    'flex-1 min-h-[44px] text-sm font-semibold transition-colors',
+                    unit === 'kg'
+                      ? 'bg-primary text-primary-foreground'
+                      : 'bg-muted text-muted-foreground'
+                  )}
+                >
+                  kg
+                </button>
+              </div>
+            )}
+          </CardContent>
+        </Card>
 
         <BackupRestore />
 
