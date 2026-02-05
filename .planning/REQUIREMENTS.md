@@ -9,16 +9,16 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Handful Tracking
 
-- [ ] **HAND-01**: User can log handfuls with three types: Fruits & Veggies (0 points), Carbs & Protein (1 point), Treats & Cheats (2 points)
-- [ ] **HAND-02**: User can tap quick-add buttons for each handful type on main screen
-- [ ] **HAND-03**: User can see today's running handful total prominently displayed
-- [ ] **HAND-04**: User can see visual indicator of current zone (under 6 = losing, 6-8 = maintaining, over 10 = gaining)
-- [ ] **HAND-05**: User can navigate to view and edit past days
+- [x] **HAND-01**: User can log handfuls with three types: Fruits & Veggies (0 points), Carbs & Protein (1 point), Treats & Cheats (2 points)
+- [x] **HAND-02**: User can tap quick-add buttons for each handful type on main screen
+- [x] **HAND-03**: User can see today's running handful total prominently displayed
+- [x] **HAND-04**: User can see visual indicator of current zone (under 6 = losing, 6-8 = maintaining, over 10 = gaining)
+- [x] **HAND-05**: User can navigate to view and edit past days
 
 ### Hunger Tracking
 
-- [ ] **HUNG-01**: User can log hunger level on 1-10 scale (1 = starving, 10 = stuffed)
-- [ ] **HUNG-02**: User can see recent hunger readings on main screen
+- [x] **HUNG-01**: User can log hunger level on 1-10 scale (1 = starving, 10 = stuffed)
+- [x] **HUNG-02**: User can see recent hunger readings on main screen
 
 ### Weight Tracking
 
@@ -27,8 +27,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Progress & Motivation
 
-- [ ] **PROG-01**: User can see daily logging streak count (any log counts: food, hunger, or weight)
-- [ ] **PROG-02**: User's streak persists across days when they log anything
+- [x] **PROG-01**: User can see daily logging streak count (any log counts: food, hunger, or weight)
+- [x] **PROG-02**: User's streak persists across days when they log anything
 
 ### Weekly Reflections
 
@@ -43,13 +43,13 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Data & Privacy
 
 - [ ] **DATA-01**: User's data is stored locally in IndexedDB (no account required)
-- [ ] **DATA-02**: User can export their data for backup (JSON/CSV)
+- [x] **DATA-02**: User can export their data for backup (JSON/CSV)
 
 ### Onboarding & UX
 
-- [ ] **UX-01**: User sees simple onboarding explaining handful concept on first launch
+- [x] **UX-01**: User sees simple onboarding explaining handful concept on first launch
 - [ ] **UX-02**: App is mobile-first with responsive design
-- [ ] **UX-03**: User sees daily summary view (today's handfuls, recent hunger, streak)
+- [x] **UX-03**: User sees daily summary view (today's handfuls, recent hunger, streak)
 
 ## v2 Requirements
 
@@ -84,26 +84,26 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HAND-01 | Phase 2 | Pending |
-| HAND-02 | Phase 2 | Pending |
-| HAND-03 | Phase 2 | Pending |
-| HAND-04 | Phase 2 | Pending |
-| HAND-05 | Phase 2 | Pending |
-| HUNG-01 | Phase 2 | Pending |
-| HUNG-02 | Phase 2 | Pending |
+| HAND-01 | Phase 2 | Complete |
+| HAND-02 | Phase 2 | Complete |
+| HAND-03 | Phase 2 | Complete |
+| HAND-04 | Phase 2 | Complete |
+| HAND-05 | Phase 2 | Complete |
+| HUNG-01 | Phase 2 | Complete |
+| HUNG-02 | Phase 2 | Complete |
 | WGHT-01 | Phase 3 | Pending |
 | WGHT-02 | Phase 3 | Pending |
-| PROG-01 | Phase 2 | Pending |
-| PROG-02 | Phase 2 | Pending |
+| PROG-01 | Phase 2 | Complete |
+| PROG-02 | Phase 2 | Complete |
 | WEEK-01 | Phase 4 | Pending |
 | WEEK-02 | Phase 4 | Pending |
 | NOTF-01 | Phase 4 | Pending |
 | NOTF-02 | Phase 4 | Pending |
 | DATA-01 | Phase 1 | Complete |
-| DATA-02 | Phase 2 | Pending |
-| UX-01 | Phase 2 | Pending |
+| DATA-02 | Phase 2 | Complete |
+| UX-01 | Phase 2 | Complete |
 | UX-02 | Phase 1 | Complete |
-| UX-03 | Phase 2 | Pending |
+| UX-03 | Phase 2 | Complete |
 
 **Coverage:**
 - v1 requirements: 20 total

@@ -5,34 +5,30 @@
 See: .planning/PROJECT.md (updated 2026-02-04)
 
 **Core value:** Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (Fruits & Veggies=0, Carbs & Protein=1, Treats & Cheats=2) and the 6/8/10 thresholds must be clear and fast to use.
-**Current focus:** Phase 2 - Core Tracking Loop
+**Current focus:** Phase 3 - Weight & Visualization
 
 ## Current Position
 
-Phase: 2 of 4 (Core Tracking Loop)
-Plan: 7 of 8
-Status: In progress
-Last activity: 2026-02-04 — Completed 02-07-PLAN.md
+Phase: 2 of 4 (Core Tracking Loop) — COMPLETE
+Plan: 8 of 8
+Status: Complete ✓
+Last activity: 2026-02-05 — Phase 2 verified and complete
 
-Progress: [█████████░] 93%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 13
+- Total plans completed: 14
 - Average duration: 4 min
-- Total execution time: ~52 min
+- Total execution time: ~60 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
-| 02-core-tracking-loop | 7 | ~27 min | ~4 min |
-
-**Recent Trend:**
-- Last 6 plans: 02-03, 02-04, 02-05, 02-06, 02-07, [next]
-- Trend: Consistent 2-5 min execution, yolo mode active, wave 3 nearing completion
+| 02-core-tracking-loop | 8 | ~35 min | ~4 min |
 
 *Updated after each plan completion*
 
@@ -85,6 +81,8 @@ Recent decisions affecting current work:
 - BOM prefix for Excel CSV compatibility: Ensures UTF-8 displays correctly on Windows
 - All log types in one CSV file: Simpler for users, easy to filter by type column
 - Date in filename for organization: Consistent with JSON backup naming
+- Fixed inset-0 for app shell: Prevents body scroll competing with child overflow on mobile
+- min-h-0 on flex containers: Required for overflow-y-auto to work in nested flex layouts
 
 ### What's Built
 
@@ -104,6 +102,7 @@ Recent decisions affecting current work:
 - **02-05**: TodayDashboard with hero total (text-7xl), zone indicator, streak badge in header
 - **02-06**: History screen with log items, delete functionality, empty state
 - **02-07**: CSV export with PapaParse, BOM for Excel, all log types in one file
+- **02-08**: Human verification passed ✓ — fixed mobile scroll and multi-log issues
 
 ### Pending Todos
 
@@ -118,6 +117,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04 18:10 UTC
-Stopped at: Completed 02-07-PLAN.md
+Last session: 2026-02-05
+Stopped at: Phase 2 complete, ready for Phase 3
 Resume file: None

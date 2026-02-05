@@ -13,7 +13,7 @@ This roadmap delivers a mobile-first mindful eating tracker using a simplified "
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation & Data Persistence** - Mobile-first PWA with reliable local storage ✓
-- [ ] **Phase 2: Core Tracking Loop** - Handful and hunger logging with streak system
+- [x] **Phase 2: Core Tracking Loop** - Handful and hunger logging with streak system ✓
 - [ ] **Phase 3: Weight & Visualization** - Weight tracking with trend smoothing
 - [ ] **Phase 4: Insights & Reflections** - Statistics, weekly reflections, and notifications
 
@@ -54,14 +54,14 @@ Plans:
 **Plans**: 8 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Bottom navigation and add sheet infrastructure
-- [ ] 02-02-PLAN.md — Date utilities and day navigation
-- [ ] 02-03-PLAN.md — Streak calculation and badge
-- [ ] 02-04-PLAN.md — Quick-add flow with type buttons and hunger input
-- [ ] 02-05-PLAN.md — Dashboard redesign with hero total and zone
-- [ ] 02-06-PLAN.md — History screen with view and delete
-- [ ] 02-07-PLAN.md — CSV export functionality
-- [ ] 02-08-PLAN.md — Human verification checkpoint
+- [x] 02-01-PLAN.md — Bottom navigation and add sheet infrastructure
+- [x] 02-02-PLAN.md — Date utilities and day navigation
+- [x] 02-03-PLAN.md — Streak calculation and badge
+- [x] 02-04-PLAN.md — Quick-add flow with type buttons and hunger input
+- [x] 02-05-PLAN.md — Dashboard redesign with hero total and zone
+- [x] 02-06-PLAN.md — History screen with view and delete
+- [x] 02-07-PLAN.md — CSV export functionality
+- [x] 02-08-PLAN.md — Human verification checkpoint
 
 ### Phase 3: Weight & Visualization
 **Goal**: User can track daily weight and see trend visualization with smoothing to avoid fluctuation discouragement
@@ -102,6 +102,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
-| 2. Core Tracking Loop | 0/8 | Ready to execute | - |
+| 2. Core Tracking Loop | 8/8 | Complete ✓ | 2026-02-05 |
 | 3. Weight & Visualization | 0/TBD | Not started | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |
