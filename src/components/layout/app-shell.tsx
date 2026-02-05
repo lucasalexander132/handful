@@ -16,7 +16,7 @@ export function AppShell({ children }: AppShellProps) {
 
       {/* Safe area padding for notched devices */}
       <div
-        className="min-h-screen flex flex-col"
+        className="h-screen flex flex-col overflow-hidden"
         style={{
           paddingTop: 'env(safe-area-inset-top)',
           paddingBottom: 'env(safe-area-inset-bottom)',
