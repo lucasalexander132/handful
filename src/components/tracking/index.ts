@@ -12,3 +12,5 @@ export { WeightKeypad } from './weight-keypad';
 export { WeightChart } from './weight-chart';
 export { WeightRangeSelector } from './weight-range-selector';
 export { FluctuationMessage } from './fluctuation-message';
+export { WeeklySummary } from './weekly-summary';
+export { HungerFoodChart } from './hunger-food-chart';

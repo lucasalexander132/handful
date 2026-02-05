@@ -16,8 +16,6 @@ export function WeightRangeSelector({
   selectedRange,
   onRangeChange,
 }: WeightRangeSelectorProps) {
-  const selectedLabel = ranges.find((r) => r.days === selectedRange)?.label ?? '30d';
-
   return (
     <div className="relative">
       <select

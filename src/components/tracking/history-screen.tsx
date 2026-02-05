@@ -6,6 +6,7 @@ import { HungerLogItem } from './hunger-log-item';
 import { WeightChart } from './weight-chart';
 import { WeightRangeSelector } from './weight-range-selector';
 import { FluctuationMessage } from './fluctuation-message';
+import { WeeklySummary } from './weekly-summary';
 import {
   useDateNavigation,
   useFoodLogsByDate,
@@ -13,6 +14,9 @@ import {
   useTodayWeight,
   useWeightHistory,
   useWeightUnit,
+  useStreak,
+  useWeeklySummary,
+  usePatternInsights,
 } from '@/hooks';
 import { isToday } from '@/lib/date-utils';
 
@@ -29,6 +33,11 @@ export function HistoryScreen() {
   const todayWeightLog = useTodayWeight();
   const recentWeights = useWeightHistory(2);
   const { unit } = useWeightUnit();
+
+  // Weekly summary & pattern insights
+  const streak = useStreak();
+  const weeklySummary = useWeeklySummary(streak?.current ?? 0);
+  const patternInsights = usePatternInsights();
 
   const isLoading = foodLogs === undefined || hungerLogs === undefined;
   const canDelete = isToday(selectedDate);  // Only delete today's entries
@@ -58,6 +67,11 @@ export function HistoryScreen() {
 
       {/* Main content */}
       <main className="flex-1 p-4 pb-20 overflow-y-auto">
+        {/* Weekly summary — shown when current week has 4+ days of data */}
+        {weeklySummary && weeklySummary.isComplete && (
+          <WeeklySummary summary={weeklySummary} insights={patternInsights} />
+        )}
+
         {/* Weight chart section — always visible regardless of selected date */}
         <div className="mb-4">
           <div className="flex items-center justify-between mb-2">
