@@ -73,10 +73,13 @@ Plans:
   3. User sees educational context about normal weight fluctuations (2-5lbs daily)
   4. User sees trend line smoothing daily noise
   5. User can select date range to view weight history
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 03-01: TBD during planning
+- [ ] 03-01-PLAN.md — Foundation: utilities, hooks, chart component, schema migration, settings
+- [ ] 03-02-PLAN.md — Weight input: custom keypad and Add sheet integration
+- [ ] 03-03-PLAN.md — Weight chart: visualization, range selector, fluctuation messages, History integration
+- [ ] 03-04-PLAN.md — Human verification checkpoint
 
 ### Phase 4: Insights & Reflections
 **Goal**: User gains behavioral awareness through statistics, weekly reflections, and configurable reminders
@@ -103,5 +106,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
 | 2. Core Tracking Loop | 8/8 | Complete ✓ | 2026-02-05 |
-| 3. Weight & Visualization | 0/TBD | Not started | - |
+| 3. Weight & Visualization | 0/4 | Not started | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |
