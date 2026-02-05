@@ -5,7 +5,9 @@ import { Capacitor } from '@capacitor/core';
 export const StorageKeys = {
   HAS_COMPLETED_ONBOARDING: 'hasCompletedOnboarding',
   LAST_BACKUP_DATE: 'lastBackupDate',
-  PREFERRED_UNIT: 'preferredUnit'
+  PREFERRED_UNIT: 'preferredUnit',
+  FLUCTUATION_DISMISSED: 'fluctuationDismissed',
+  FLUCTUATION_LAST_SHOWN: 'fluctuationLastShown',
 } as const;
 
 // Check if we're running in a native Capacitor environment

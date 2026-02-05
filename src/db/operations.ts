@@ -8,10 +8,11 @@ export function getToday(): string {
 // Food log operations
 export async function addFoodLog(
   category: FoodLog['category'],
-  handfuls: number = 1
+  handfuls: number = 1,
+  date?: string
 ): Promise<number> {
   return db.foodLogs.add({
-    date: getToday(),
+    date: date ?? getToday(),
     category,
     handfuls,
     timestamp: Date.now()
@@ -31,9 +32,9 @@ export async function deleteFoodLog(id: number): Promise<void> {
 }
 
 // Hunger log operations
-export async function addHungerLog(level: number): Promise<number> {
+export async function addHungerLog(level: number, date?: string): Promise<number> {
   return db.hungerLogs.add({
-    date: getToday(),
+    date: date ?? getToday(),
     level,
     timestamp: Date.now()
   });
@@ -44,15 +45,18 @@ export async function getTodayHungerLogs(): Promise<HungerLog[]> {
 }
 
 // Weight log operations
-export async function addWeightLog(weight: number): Promise<number> {
+export async function addWeightLog(
+  weight: number,
+  unit: string = 'lbs'
+): Promise<number> {
   const date = getToday();
   // Upsert - replace if exists for today
   const existing = await db.weightLogs.where('date').equals(date).first();
   if (existing) {
-    await db.weightLogs.update(existing.id!, { weight, timestamp: Date.now() });
+    await db.weightLogs.update(existing.id!, { weight, unit, timestamp: Date.now() });
     return existing.id!;
   }
-  return db.weightLogs.add({ date, weight, timestamp: Date.now() });
+  return db.weightLogs.add({ date, weight, unit, timestamp: Date.now() });
 }
 
 export async function getWeightHistory(days: number = 30): Promise<WeightLog[]> {

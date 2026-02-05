@@ -78,3 +78,10 @@ export function useHandfulTotalByDate(date: string) {
     return sum + (log.handfuls * points);
   }, 0);
 }
+
+// Hook for all weight logs (for "All" time range in charts)
+export function useAllWeightLogs() {
+  return useLiveQuery(
+    () => db.weightLogs.orderBy('date').toArray()
+  );
+}

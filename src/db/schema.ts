@@ -22,6 +22,7 @@ export interface WeightLog {
   id?: number;
   date: string;              // YYYY-MM-DD format (unique per day)
   weight: number;            // In user's preferred unit
+  unit?: string;             // 'lbs' or 'kg' — added in v2
   timestamp: number;
 }
 
@@ -36,6 +37,19 @@ export class HandfulDatabase extends Dexie {
       foodLogs: '++id, date, category, timestamp',
       hungerLogs: '++id, date, timestamp',
       weightLogs: '++id, &date, timestamp'  // &date = unique index
+    });
+
+    // v2: Add unit field to weight logs (not indexed, stores definition unchanged)
+    this.version(2).stores({
+      foodLogs: '++id, date, category, timestamp',
+      hungerLogs: '++id, date, timestamp',
+      weightLogs: '++id, &date, timestamp'
+    }).upgrade(tx => {
+      return tx.table('weightLogs').toCollection().modify(log => {
+        if (!log.unit) {
+          log.unit = 'lbs';
+        }
+      });
     });
   }
 }
