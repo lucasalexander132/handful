@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-04)
 
 **Core value:** Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (Fruits & Veggies=0, Carbs & Protein=1, Treats & Cheats=2) and the 6/8/10 thresholds must be clear and fast to use.
-**Current focus:** Phase 3 - Weight & Visualization — COMPLETE
+**Current focus:** Phase 4 - Insights & Reflections — In Progress
 
 ## Current Position
 
-Phase: 3 of 4 (Weight & Visualization) — COMPLETE
-Plan: 4 of 4
-Status: Complete ✓
-Last activity: 2026-02-05 — Phase 3 verified and complete
+Phase: 4 of 4 (Insights & Reflections)
+Plan: 2 of 3
+Status: In progress
+Last activity: 2026-02-05 — Completed 04-02-PLAN.md
 
-Progress: [██████████████░░] 90% (18/20 plans)
+Progress: [███████████████░] 95% (19/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 18
+- Total plans completed: 19
 - Average duration: ~4 min
-- Total execution time: ~72 min
+- Total execution time: ~74 min
 
 **By Phase:**
 
@@ -30,6 +30,7 @@ Progress: [██████████████░░] 90% (18/20 plans)
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
 | 03-weight-visualization | 4 | ~12 min | ~3 min |
+| 04-insights-reflections | 2/3 | ~4 min | ~2 min |
 
 *Updated after each plan completion*
 
@@ -98,6 +99,12 @@ Recent decisions affecting current work:
 - Sheet closes after logging (weight or food): Clean exit, no multi-log loop
 - Range selector as dropdown: Compact, mobile-friendly for 4 options
 
+**From Phase 4:**
+- Native platform gating: all notification calls check isNativePlatform() first, graceful web fallback
+- On/Off segmented toggle for notifications: matches existing weight unit pattern
+- Two-button onboarding prompt: Enable Reminders / Maybe Later (non-intrusive)
+- Default notification times: 8:00 AM morning (weight), 7:00 PM evening (food)
+
 ### What's Built
 
 **Phase 1 - Foundation & Data Persistence:**
@@ -124,6 +131,10 @@ Recent decisions affecting current work:
 - **03-03**: Weight chart with EWMA trend line, range selector, fluctuation education messages
 - **03-04**: Human verification passed ✓ — fixed sheet close behavior, settings scroll, range dropdown
 
+**Phase 4 - Insights & Reflections:**
+- **04-01**: Weekly summary card and pattern insights on History screen
+- **04-02**: Notification reminders with Capacitor LocalNotifications, settings UI, onboarding prompt
+
 ### Pending Todos
 
 None yet.
@@ -138,5 +149,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Phase 3 complete, ready for Phase 4
+Stopped at: Completed 04-02-PLAN.md
 Resume file: None
