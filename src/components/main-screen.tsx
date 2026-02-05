@@ -12,7 +12,7 @@ interface MainScreenProps {
 
 export function MainScreen({ onOpenSettings, dateNav }: MainScreenProps) {
   return (
-    <div className="flex-1 flex flex-col">
+    <div className="flex-1 flex flex-col min-h-0">
       {/* Header */}
       <header className="flex items-center justify-between p-4 border-b border-border">
         <h1 className="text-xl font-bold text-primary">Handful</h1>

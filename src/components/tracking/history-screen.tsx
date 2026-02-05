@@ -24,7 +24,7 @@ export function HistoryScreen() {
   ].sort((a, b) => b.timestamp - a.timestamp);  // Most recent first
 
   return (
-    <div className="flex-1 flex flex-col">
+    <div className="flex-1 flex flex-col min-h-0">
       {/* Header */}
       <header className="p-4 border-b border-border">
         <h1 className="text-xl font-bold text-primary mb-2">History</h1>

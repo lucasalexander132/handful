@@ -11,12 +11,12 @@ export function AppShell({ children }: AppShellProps) {
   usePersistentStorage();
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="fixed inset-0 bg-background text-foreground flex flex-col">
       <OfflineIndicator />
 
       {/* Safe area padding for notched devices */}
       <div
-        className="h-screen flex flex-col overflow-hidden"
+        className="flex-1 flex flex-col min-h-0"
         style={{
           paddingTop: 'env(safe-area-inset-top)',
           paddingBottom: 'env(safe-area-inset-bottom)',
