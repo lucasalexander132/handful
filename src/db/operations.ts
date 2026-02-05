@@ -82,6 +82,19 @@ export async function deleteHungerLog(id: number): Promise<void> {
   return db.hungerLogs.delete(id);
 }
 
+// Date-range query helpers
+export async function getFoodLogsByDateRange(startDate: string, endDate: string): Promise<FoodLog[]> {
+  return db.foodLogs.where('date').between(startDate, endDate, true, true).toArray();
+}
+
+export async function getHungerLogsByDateRange(startDate: string, endDate: string): Promise<HungerLog[]> {
+  return db.hungerLogs.where('date').between(startDate, endDate, true, true).toArray();
+}
+
+export async function getWeightLogsByDateRange(startDate: string, endDate: string): Promise<WeightLog[]> {
+  return db.weightLogs.where('date').between(startDate, endDate, true, true).toArray();
+}
+
 // Format timestamp for display (e.g., "2:34 PM")
 export function formatLogTime(timestamp: number): string {
   return new Date(timestamp).toLocaleTimeString([], {

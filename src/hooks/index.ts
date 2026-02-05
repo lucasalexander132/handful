@@ -6,3 +6,5 @@ export { useStreak } from './useStreak';
 export { useDateNavigation } from './useDateNavigation';
 export { useWeightUnit } from './useWeightUnit';
 export type { WeightUnit } from './useWeightUnit';
+export { useWeeklySummary } from './useWeeklySummary';
+export { usePatternInsights } from './usePatternInsights';
