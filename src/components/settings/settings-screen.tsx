@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { ThemeToggle } from './theme-toggle';
 import { BackupRestore } from './backup-restore';
+import { NotificationSettings } from './notification-settings';
 import { useWeightUnit } from '@/hooks';
 import { cn } from '@/lib/utils';
 
@@ -69,6 +70,8 @@ export function SettingsScreen({ onBack, onViewTutorial }: SettingsScreenProps) 
             )}
           </CardContent>
         </Card>
+
+        <NotificationSettings />
 
         <BackupRestore />
 
