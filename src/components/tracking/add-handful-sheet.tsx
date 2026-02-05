@@ -1,12 +1,12 @@
-import { useState } from 'react';
+import { useState, useCallback } from 'react';
 import {
   Drawer,
   DrawerContent,
   DrawerHeader,
   DrawerTitle,
 } from '@/components/ui/drawer';
-import { HandfulTypeButton } from './handful-type-button';
 import { HungerInput } from './hunger-input';
+import { HandfulCarousel } from './handful-carousel';
 import { addFoodLog, addHungerLog } from '@/db/operations';
 import type { FoodLog } from '@/db/schema';
 
@@ -15,37 +15,34 @@ type Category = FoodLog['category'];
 interface AddHandfulSheetProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  date: string;
 }
 
-export function AddHandfulSheet({ open, onOpenChange }: AddHandfulSheetProps) {
-  const [selectedCategory, setSelectedCategory] = useState<Category | null>(null);
+export function AddHandfulSheet({ open, onOpenChange, date }: AddHandfulSheetProps) {
+  const [hungerLevel, setHungerLevel] = useState<number | null>(null);
   const [isLogging, setIsLogging] = useState(false);
 
-  const handleCategorySelect = (category: Category) => {
-    setSelectedCategory(category);
+  const handleHungerSelect = (level: number) => {
+    setHungerLevel(level);
   };
 
-  const handleHungerSelect = async (level: number) => {
-    if (!selectedCategory || isLogging) return;
+  const handleCategorySelect = useCallback(async (category: Category) => {
+    if (hungerLevel === null || isLogging) return;
 
     setIsLogging(true);
     try {
-      // Log both food and hunger
-      await addFoodLog(selectedCategory, 1);
-      await addHungerLog(level);
+      await addFoodLog(category, 1, date);
+      await addHungerLog(hungerLevel, date);
 
-      // Close sheet and reset after logging
-      setSelectedCategory(null);
-      onOpenChange(false);
+      setHungerLevel(null);
     } finally {
       setIsLogging(false);
     }
-  };
+  }, [hungerLevel, isLogging, onOpenChange, date]);
 
   const handleOpenChange = (newOpen: boolean) => {
     if (!newOpen) {
-      // Reset state when closing
-      setSelectedCategory(null);
+      setHungerLevel(null);
     }
     onOpenChange(newOpen);
   };
@@ -55,36 +52,28 @@ export function AddHandfulSheet({ open, onOpenChange }: AddHandfulSheetProps) {
       <DrawerContent className="px-4 pb-8">
         <DrawerHeader className="text-center">
           <DrawerTitle>
-            {selectedCategory ? 'Hunger Level' : 'Add Handful'}
+            {hungerLevel !== null ? 'Add Handful' : 'Hunger Level'}
           </DrawerTitle>
         </DrawerHeader>
 
-        {!selectedCategory ? (
-          // Step 1: Select type
-          <div className="flex gap-3 py-4">
-            <HandfulTypeButton
-              category="fruits-veggies"
-              onClick={handleCategorySelect}
-            />
-            <HandfulTypeButton
-              category="carbs-protein"
-              onClick={handleCategorySelect}
-            />
-            <HandfulTypeButton
-              category="treats-cheats"
-              onClick={handleCategorySelect}
-            />
-          </div>
-        ) : (
-          // Step 2: Select hunger level
+        {hungerLevel === null ? (
           <div className="py-4">
             <HungerInput onSelect={handleHungerSelect} />
+          </div>
+        ) : (
+          <div>
+            <div className="text-center mb-2">
+              <p className="text-sm text-muted-foreground">
+                Hunger: {hungerLevel}/10 — Swipe to pick, tap to log
+              </p>
+            </div>
+            <HandfulCarousel onSelect={handleCategorySelect} disabled={isLogging} />
             <button
               type="button"
-              onClick={() => setSelectedCategory(null)}
-              className="mt-4 w-full py-2 text-sm text-muted-foreground"
+              onClick={() => setHungerLevel(null)}
+              className="mt-2 w-full py-2 text-sm text-muted-foreground"
             >
-              Back to type selection
+              Back to hunger level
             </button>
           </div>
         )}
