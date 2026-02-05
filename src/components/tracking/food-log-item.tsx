@@ -14,10 +14,10 @@ const categoryLabels: Record<FoodLog['category'], string> = {
   'treats-cheats': 'Treats & Cheats',
 };
 
-const categoryColors: Record<FoodLog['category'], string> = {
-  'fruits-veggies': 'bg-green-600',
-  'carbs-protein': 'bg-amber-700',
-  'treats-cheats': 'bg-orange-500',
+const categoryImages: Record<FoodLog['category'], string> = {
+  'fruits-veggies': '/images/handful_veggies.png',
+  'carbs-protein': '/images/handful_normal.png',
+  'treats-cheats': '/images/handful_candies.png',
 };
 
 export function FoodLogItem({ log, canDelete }: FoodLogItemProps) {
@@ -30,7 +30,11 @@ export function FoodLogItem({ log, canDelete }: FoodLogItemProps) {
   return (
     <div className="flex items-center justify-between py-3 border-b border-border last:border-0">
       <div className="flex items-center gap-3">
-        <div className={`w-3 h-3 rounded-full ${categoryColors[log.category]}`} />
+        <img
+          src={categoryImages[log.category]}
+          alt={categoryLabels[log.category]}
+          className="w-8 h-8 rounded-full object-cover"
+        />
         <div>
           <p className="font-medium">{categoryLabels[log.category]}</p>
           <p className="text-sm text-muted-foreground">

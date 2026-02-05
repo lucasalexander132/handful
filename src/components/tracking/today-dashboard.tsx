@@ -4,22 +4,18 @@ import { useHandfulTotalByDate } from '@/hooks';
 
 interface TodayDashboardProps {
   date: string;
-  onPreviousDay: () => void;
-  onNextDay: () => void;
-  canGoForward: boolean;
+  onDateChange: (date: string) => void;
 }
 
 function getZoneLabel(total: number): string {
-  if (total < 6) return 'Under 6';
-  if (total <= 10) return '6-10';
-  return 'Over 10';
+  if (total < 6) return 'Under 6 - Weight Loss';
+  if (total <= 8) return '6-8 - Maintenance';
+  return '8+ - Weight Gain';
 }
 
 export function TodayDashboard({
   date,
-  onPreviousDay,
-  onNextDay,
-  canGoForward,
+  onDateChange,
 }: TodayDashboardProps) {
   const total = useHandfulTotalByDate(date);
   const isLoading = total === undefined;
@@ -29,9 +25,7 @@ export function TodayDashboard({
       {/* Date Navigator */}
       <DayNavigator
         date={date}
-        onPrevious={onPreviousDay}
-        onNext={onNextDay}
-        canGoForward={canGoForward}
+        onDateChange={onDateChange}
       />
 
       {/* Hero Total Card */}
