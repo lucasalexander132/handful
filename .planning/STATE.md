@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-04)
 
 **Core value:** Simple, sustainable food awareness without the complexity or pressure of calorie counting. If nothing else works, the handful system (Fruits & Veggies=0, Carbs & Protein=1, Treats & Cheats=2) and the 6/8/10 thresholds must be clear and fast to use.
-**Current focus:** Phase 3 - Weight & Visualization
+**Current focus:** Phase 3 - Weight & Visualization — COMPLETE
 
 ## Current Position
 
-Phase: 3 of 4 (Weight & Visualization)
-Plan: 3 of 4
-Status: In progress
-Last activity: 2026-02-05 — Completed 03-03-PLAN.md
+Phase: 3 of 4 (Weight & Visualization) — COMPLETE
+Plan: 4 of 4
+Status: Complete ✓
+Last activity: 2026-02-05 — Phase 3 verified and complete
 
-Progress: [█████████████░░░] 85% (17/20 plans)
+Progress: [██████████████░░] 90% (18/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 17
+- Total plans completed: 18
 - Average duration: ~4 min
-- Total execution time: ~67 min
+- Total execution time: ~72 min
 
 **By Phase:**
 
@@ -29,7 +29,7 @@ Progress: [█████████████░░░] 85% (17/20 plans)
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
-| 03-weight-visualization | 3 | ~7 min | ~2.3 min |
+| 03-weight-visualization | 4 | ~12 min | ~3 min |
 
 *Updated after each plan completion*
 
@@ -95,6 +95,8 @@ Recent decisions affecting current work:
 - hasEdited flag for pre-fill replacement: First digit press replaces entire pre-filled value
 - Chart independent of DayNavigator: always shows full selected range, only logs filter by date
 - Fluctuation message max once per day with permanent don't-show-again opt-out
+- Sheet closes after logging (weight or food): Clean exit, no multi-log loop
+- Range selector as dropdown: Compact, mobile-friendly for 4 options
 
 ### What's Built
 
@@ -120,6 +122,7 @@ Recent decisions affecting current work:
 - **03-01**: EWMA calculation, weight utils, unit hook, chart component, schema v2, settings toggle
 - **03-02**: Custom weight keypad, branching choice screen in Add sheet, auto-skip logic
 - **03-03**: Weight chart with EWMA trend line, range selector, fluctuation education messages
+- **03-04**: Human verification passed ✓ — fixed sheet close behavior, settings scroll, range dropdown
 
 ### Pending Todos
 
@@ -135,5 +138,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Completed 03-03-PLAN.md
+Stopped at: Phase 3 complete, ready for Phase 4
 Resume file: None

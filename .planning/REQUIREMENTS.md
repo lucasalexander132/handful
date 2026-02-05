@@ -22,8 +22,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Weight Tracking
 
-- [ ] **WGHT-01**: User can log daily weight
-- [ ] **WGHT-02**: User can see weight history as simple line graph with trend smoothing
+- [x] **WGHT-01**: User can log daily weight
+- [x] **WGHT-02**: User can see weight history as simple line graph with trend smoothing
 
 ### Progress & Motivation
 
@@ -91,8 +91,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | HAND-05 | Phase 2 | Complete |
 | HUNG-01 | Phase 2 | Complete |
 | HUNG-02 | Phase 2 | Complete |
-| WGHT-01 | Phase 3 | Pending |
-| WGHT-02 | Phase 3 | Pending |
+| WGHT-01 | Phase 3 | Complete |
+| WGHT-02 | Phase 3 | Complete |
 | PROG-01 | Phase 2 | Complete |
 | PROG-02 | Phase 2 | Complete |
 | WEEK-01 | Phase 4 | Pending |
