@@ -9,19 +9,19 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 
 ## Current Position
 
-Phase: 2 of 4 (Core Tracking Loop) — COMPLETE
-Plan: 8 of 8
-Status: Complete ✓
-Last activity: 2026-02-05 — Phase 2 verified and complete
+Phase: 3 of 4 (Weight & Visualization)
+Plan: 1 of 4
+Status: In progress
+Last activity: 2026-02-05 — Completed 03-01-PLAN.md
 
-Progress: [██████████] 100%
+Progress: [████████████░░░░] 75% (15/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 14
-- Average duration: 4 min
-- Total execution time: ~60 min
+- Total plans completed: 15
+- Average duration: ~4 min
+- Total execution time: ~63 min
 
 **By Phase:**
 
@@ -29,6 +29,7 @@ Progress: [██████████] 100%
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
+| 03-weight-visualization | 1 | ~3 min | ~3 min |
 
 *Updated after each plan completion*
 
@@ -84,6 +85,12 @@ Recent decisions affecting current work:
 - Fixed inset-0 for app shell: Prevents body scroll competing with child overflow on mobile
 - min-h-0 on flex containers: Required for overflow-y-auto to work in nested flex layouts
 
+**From Phase 3:**
+- EWMA alpha=0.1 with 3-point init: Smooth trend, reduced initial bias
+- Manual chart component over shadcn CLI: Avoids Recharts v2/v3 conflict with React 19
+- Segmented control for lbs/kg toggle: Clearer than dropdown for binary choice
+- Fluctuation thresholds 2.0 lbs / 0.9 kg: Research-backed normal daily fluctuation range
+
 ### What's Built
 
 **Phase 1 - Foundation & Data Persistence:**
@@ -104,6 +111,9 @@ Recent decisions affecting current work:
 - **02-07**: CSV export with PapaParse, BOM for Excel, all log types in one file
 - **02-08**: Human verification passed ✓ — fixed mobile scroll and multi-log issues
 
+**Phase 3 - Weight & Visualization:**
+- **03-01**: EWMA calculation, weight utils, unit hook, chart component, schema v2, settings toggle
+
 ### Pending Todos
 
 None yet.
@@ -112,11 +122,11 @@ None yet.
 
 **From Research:**
 - Phase 2: ✅ Implemented 1-day grace period for streaks
-- Phase 3: Display moving averages prominently — raw daily weights discourage users
+- Phase 3: ✅ EWMA trend smoothing built (03-01) — display prominently in chart (03-03)
 - Phase 4: Reflection prompts need behavior change research — avoid triggering disordered eating
 
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Phase 2 complete, ready for Phase 3
+Stopped at: Completed 03-01-PLAN.md
 Resume file: None

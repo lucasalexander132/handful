@@ -76,7 +76,7 @@ Plans:
 **Plans**: 4 plans
 
 Plans:
-- [ ] 03-01-PLAN.md — Foundation: utilities, hooks, chart component, schema migration, settings
+- [x] 03-01-PLAN.md — Foundation: utilities, hooks, chart component, schema migration, settings
 - [ ] 03-02-PLAN.md — Weight input: custom keypad and Add sheet integration
 - [ ] 03-03-PLAN.md — Weight chart: visualization, range selector, fluctuation messages, History integration
 - [ ] 03-04-PLAN.md — Human verification checkpoint
@@ -106,5 +106,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Foundation & Data Persistence | 6/6 | Complete ✓ | 2026-02-04 |
 | 2. Core Tracking Loop | 8/8 | Complete ✓ | 2026-02-05 |
-| 3. Weight & Visualization | 0/4 | Not started | - |
+| 3. Weight & Visualization | 1/4 | In progress | - |
 | 4. Insights & Reflections | 0/TBD | Not started | - |
