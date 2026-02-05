@@ -31,7 +31,7 @@ export function MainScreen({ onOpenSettings, dateNav }: MainScreenProps) {
       </header>
 
       {/* Main content */}
-      <main className="flex-1 p-4 overflow-y-auto">
+      <main className="flex-1 p-4 pb-20 overflow-y-auto">
         <TodayDashboard
           date={dateNav.selectedDate}
           onDateChange={dateNav.setSelectedDate}

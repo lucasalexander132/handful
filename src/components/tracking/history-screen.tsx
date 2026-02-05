@@ -8,9 +8,7 @@ import { isToday } from '@/lib/date-utils';
 export function HistoryScreen() {
   const {
     selectedDate,
-    goToPreviousDay,
-    goToNextDay,
-    canGoForward,
+    setSelectedDate,
   } = useDateNavigation();
 
   const foodLogs = useFoodLogsByDate(selectedDate);
@@ -32,14 +30,12 @@ export function HistoryScreen() {
         <h1 className="text-xl font-bold text-primary mb-2">History</h1>
         <DayNavigator
           date={selectedDate}
-          onPrevious={goToPreviousDay}
-          onNext={goToNextDay}
-          canGoForward={canGoForward}
+          onDateChange={setSelectedDate}
         />
       </header>
 
       {/* Main content */}
-      <main className="flex-1 p-4 overflow-y-auto">
+      <main className="flex-1 p-4 pb-20 overflow-y-auto">
         {isLoading ? (
           <div className="animate-pulse space-y-4">
             {[1, 2, 3].map(i => (
