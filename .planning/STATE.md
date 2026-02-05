@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-04)
 ## Current Position
 
 Phase: 3 of 4 (Weight & Visualization)
-Plan: 2 of 4
+Plan: 3 of 4
 Status: In progress
-Last activity: 2026-02-05 — Completed 03-02-PLAN.md
+Last activity: 2026-02-05 — Completed 03-03-PLAN.md
 
-Progress: [█████████████░░░] 80% (16/20 plans)
+Progress: [█████████████░░░] 85% (17/20 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 16
+- Total plans completed: 17
 - Average duration: ~4 min
-- Total execution time: ~65 min
+- Total execution time: ~67 min
 
 **By Phase:**
 
@@ -29,7 +29,7 @@ Progress: [█████████████░░░] 80% (16/20 plans)
 |-------|-------|-------|----------|
 | 01-foundation-data-persistence | 6 | ~25 min | ~4 min |
 | 02-core-tracking-loop | 8 | ~35 min | ~4 min |
-| 03-weight-visualization | 2 | ~5 min | ~2.5 min |
+| 03-weight-visualization | 3 | ~7 min | ~2.3 min |
 
 *Updated after each plan completion*
 
@@ -93,6 +93,8 @@ Recent decisions affecting current work:
 - String-based weight input state: Prevents floating point display artifacts in keypad
 - Branching choice screen in Add sheet: Log Weight vs Log Food, auto-skips when weight already logged
 - hasEdited flag for pre-fill replacement: First digit press replaces entire pre-filled value
+- Chart independent of DayNavigator: always shows full selected range, only logs filter by date
+- Fluctuation message max once per day with permanent don't-show-again opt-out
 
 ### What's Built
 
@@ -117,6 +119,7 @@ Recent decisions affecting current work:
 **Phase 3 - Weight & Visualization:**
 - **03-01**: EWMA calculation, weight utils, unit hook, chart component, schema v2, settings toggle
 - **03-02**: Custom weight keypad, branching choice screen in Add sheet, auto-skip logic
+- **03-03**: Weight chart with EWMA trend line, range selector, fluctuation education messages
 
 ### Pending Todos
 
@@ -126,11 +129,11 @@ None yet.
 
 **From Research:**
 - Phase 2: ✅ Implemented 1-day grace period for streaks
-- Phase 3: ✅ EWMA trend smoothing built (03-01) — display prominently in chart (03-03)
+- Phase 3: ✅ EWMA trend smoothing displayed prominently in chart (03-03 complete)
 - Phase 4: Reflection prompts need behavior change research — avoid triggering disordered eating
 
 ## Session Continuity
 
 Last session: 2026-02-05
-Stopped at: Completed 03-02-PLAN.md
+Stopped at: Completed 03-03-PLAN.md
 Resume file: None
