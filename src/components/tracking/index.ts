@@ -9,3 +9,5 @@ export { FoodLogItem } from './food-log-item';
 export { HungerLogItem } from './hunger-log-item';
 export { HistoryScreen } from './history-screen';
 export { WeightKeypad } from './weight-keypad';
+export { WeightChart } from './weight-chart';
+export { WeightRangeSelector } from './weight-range-selector';
