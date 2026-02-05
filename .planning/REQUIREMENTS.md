@@ -32,13 +32,13 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Weekly Reflections
 
-- [ ] **WEEK-01**: User can see weekly summary stats (avg handfuls, weight change)
-- [ ] **WEEK-02**: User can respond to weekly prompts: what went well / what you struggled with
+- [x] **WEEK-01**: User can see weekly summary stats (avg handfuls, weight change)
+- [N/A] **WEEK-02**: ~~User can respond to weekly prompts~~ (dropped — reflections removed from scope)
 
 ### Notifications
 
-- [ ] **NOTF-01**: User can set up push notification reminders at configurable times
-- [ ] **NOTF-02**: User receives reminder notifications to log handfuls
+- [x] **NOTF-01**: User can set up push notification reminders at configurable times
+- [x] **NOTF-02**: User receives reminder notifications to log handfuls
 
 ### Data & Privacy
 
@@ -95,10 +95,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | WGHT-02 | Phase 3 | Complete |
 | PROG-01 | Phase 2 | Complete |
 | PROG-02 | Phase 2 | Complete |
-| WEEK-01 | Phase 4 | Pending |
-| WEEK-02 | Phase 4 | Pending |
-| NOTF-01 | Phase 4 | Pending |
-| NOTF-02 | Phase 4 | Pending |
+| WEEK-01 | Phase 4 | Complete |
+| WEEK-02 | Phase 4 | N/A (dropped) |
+| NOTF-01 | Phase 4 | Complete |
+| NOTF-02 | Phase 4 | Complete |
 | DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 2 | Complete |
 | UX-01 | Phase 2 | Complete |
